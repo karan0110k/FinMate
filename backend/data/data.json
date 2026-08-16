@@ -1,0 +1,4679 @@
+{
+  "expenses": [
+    {
+      "id": "be176080-cd1b-4f5f-b8fe-ec270408f901",
+      "user_id": "61d31099-01cd-4287-8eba-1563a8bf5c11",
+      "amount": 6.5,
+      "description": "Starbucks iced latte",
+      "category": "Food",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T12:51:04.214059+00:00"
+    },
+    {
+      "id": "903e38d0-8596-4bc3-a694-855633a8eb5f",
+      "user_id": "61d31099-01cd-4287-8eba-1563a8bf5c11",
+      "amount": 82.4,
+      "description": "Target Superstore",
+      "category": "Shopping",
+      "date": "2026-08-15",
+      "created_at": "2026-08-16T12:56:08.947893+00:00"
+    },
+    {
+      "id": "69aebfe9-e779-4635-8178-443913430270",
+      "user_id": "61d31099-01cd-4287-8eba-1563a8bf5c11",
+      "amount": 34.99,
+      "description": "Amazon Market",
+      "category": "Groceries",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T12:56:08.949085+00:00"
+    },
+    {
+      "id": "bedc2795-9159-44f5-805a-a1624fb618a3",
+      "user_id": "61d31099-01cd-4287-8eba-1563a8bf5c11",
+      "amount": 79.0,
+      "description": "MacBook Charger",
+      "category": "Shopping",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T12:56:15.369634+00:00"
+    },
+    {
+      "id": "82796c0c-a6d8-4bd4-ab0a-b75ea9b22a39",
+      "user_id": "61d31099-01cd-4287-8eba-1563a8bf5c11",
+      "amount": 18.5,
+      "description": "Coffee Bean Bag",
+      "category": "Groceries",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T12:56:15.371553+00:00"
+    },
+    {
+      "id": "56118fd3-8538-4ed6-b358-78c1fa1c0429",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-01-01",
+      "created_at": "2026-08-16T12:56:47.942528+00:00"
+    },
+    {
+      "id": "2ca2c034-969f-433e-89e2-70d2fd80c1b3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-01-01",
+      "created_at": "2026-08-16T12:56:47.944169+00:00"
+    },
+    {
+      "id": "2030cc62-0048-4a1c-a682-049b5e548848",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 930.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-01-02",
+      "created_at": "2026-08-16T12:56:47.944916+00:00"
+    },
+    {
+      "id": "92ff6092-ce46-4890-8cab-5d3dcea170c1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-01-07",
+      "created_at": "2026-08-16T12:56:47.945583+00:00"
+    },
+    {
+      "id": "498e7262-c369-4b7b-9764-9ec8c50f12b0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2022-01-12",
+      "created_at": "2026-08-16T12:56:47.951201+00:00"
+    },
+    {
+      "id": "559c0529-4c41-4666-a79a-0b9e1a9ac118",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 275.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-01-12",
+      "created_at": "2026-08-16T12:56:47.952004+00:00"
+    },
+    {
+      "id": "2fefdbdb-f326-4115-a566-e1bb6b49b361",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 85.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-01-12",
+      "created_at": "2026-08-16T12:56:47.952745+00:00"
+    },
+    {
+      "id": "92948928-a938-45f6-83ef-ac41eb807f5c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 563.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-01-13",
+      "created_at": "2026-08-16T12:56:47.953667+00:00"
+    },
+    {
+      "id": "8763aab3-d738-4c60-a24e-1a56312bb3a5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7000.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-01-14",
+      "created_at": "2026-08-16T12:56:47.954498+00:00"
+    },
+    {
+      "id": "3107ddff-2cce-465f-8d21-ec1e9189c070",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 189.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-01-22",
+      "created_at": "2026-08-16T12:56:47.955312+00:00"
+    },
+    {
+      "id": "3bcac891-d71b-4587-89e4-751451c8cf60",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-01-25",
+      "created_at": "2026-08-16T12:56:47.956442+00:00"
+    },
+    {
+      "id": "1ad100c2-da4c-426f-95ad-c66b57116093",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2400.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-01-29",
+      "created_at": "2026-08-16T12:56:47.957382+00:00"
+    },
+    {
+      "id": "429d230a-3875-4bf0-9ac1-b8a9e952f6e3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 142.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-01-29",
+      "created_at": "2026-08-16T12:56:47.958225+00:00"
+    },
+    {
+      "id": "5322df48-b8c1-43f3-ab12-8f2c43dd2a45",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3187.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-02-01",
+      "created_at": "2026-08-16T12:56:47.959033+00:00"
+    },
+    {
+      "id": "dbbf0b83-9ca0-4938-b683-f98b979a11bc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 750.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-02-02",
+      "created_at": "2026-08-16T12:56:47.959817+00:00"
+    },
+    {
+      "id": "0141e591-817c-47e2-bb3c-1464e90ddd9f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 19600.0,
+      "description": "STATEBAN",
+      "category": "Other",
+      "date": "2022-02-04",
+      "created_at": "2026-08-16T12:56:47.960666+00:00"
+    },
+    {
+      "id": "2248e2ef-3c99-44fd-b02f-a26195550df7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-02-04",
+      "created_at": "2026-08-16T12:56:47.961490+00:00"
+    },
+    {
+      "id": "9350975f-d30b-4204-9d1c-28b618ebcb23",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-02-04",
+      "created_at": "2026-08-16T12:56:47.962299+00:00"
+    },
+    {
+      "id": "c5fd2d80-c52d-493d-9748-b8ceb1fe8027",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 52521.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-02-05",
+      "created_at": "2026-08-16T12:56:47.963112+00:00"
+    },
+    {
+      "id": "3e4e99f4-a3d7-4cb2-be2f-a7f47a3e385d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-02-05",
+      "created_at": "2026-08-16T12:56:47.963858+00:00"
+    },
+    {
+      "id": "e262afc8-91c8-48e1-9ef0-35c1e5db801d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 302.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-02-10",
+      "created_at": "2026-08-16T12:56:47.964631+00:00"
+    },
+    {
+      "id": "214856b0-a819-409c-8ffa-6f9b73b7a0ca",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 85.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-02-10",
+      "created_at": "2026-08-16T12:56:47.965376+00:00"
+    },
+    {
+      "id": "8ac84470-42a9-40a2-8bf5-d98cfa6ed400",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2400.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-02-11",
+      "created_at": "2026-08-16T12:56:47.966173+00:00"
+    },
+    {
+      "id": "56a4acc7-361b-47f7-a1cd-90d722f5b3b7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-02-11",
+      "created_at": "2026-08-16T12:56:47.966961+00:00"
+    },
+    {
+      "id": "14c5be2b-5779-44b0-949e-30cb67caec7d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 600.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-02-16",
+      "created_at": "2026-08-16T12:56:47.967796+00:00"
+    },
+    {
+      "id": "3d0e5080-4973-4e19-9645-2cacb5d9701f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 112.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-02-21",
+      "created_at": "2026-08-16T12:56:47.968610+00:00"
+    },
+    {
+      "id": "199eba67-fc5f-4560-b0d5-0678e523d775",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 8.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-02-21",
+      "created_at": "2026-08-16T12:56:47.969407+00:00"
+    },
+    {
+      "id": "521a5b3a-e817-4aa1-a9fd-955286d30648",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 59.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-02-21",
+      "created_at": "2026-08-16T12:56:47.970147+00:00"
+    },
+    {
+      "id": "601ec8ad-6a19-4dde-9020-c9032ece3aaa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 59.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-02-21",
+      "created_at": "2026-08-16T12:56:47.970895+00:00"
+    },
+    {
+      "id": "d9816429-24c5-455d-9ccc-755583006f6c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 21000.0,
+      "description": "ABDULHAME",
+      "category": "Other",
+      "date": "2022-02-21",
+      "created_at": "2026-08-16T12:56:47.971860+00:00"
+    },
+    {
+      "id": "621994c9-d3d1-430b-ba52-298dbcb88f53",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4080.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-02-24",
+      "created_at": "2026-08-16T12:56:47.972748+00:00"
+    },
+    {
+      "id": "e61e9639-8759-40d0-b260-541edbed9f65",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-02-26",
+      "created_at": "2026-08-16T12:56:47.973623+00:00"
+    },
+    {
+      "id": "1f3501be-3b99-4ca6-9a2f-50a7f5eebffe",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-02-26",
+      "created_at": "2026-08-16T12:56:47.974525+00:00"
+    },
+    {
+      "id": "5c9a56d1-8069-4f4b-965c-b23121e71646",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-01",
+      "created_at": "2026-08-16T12:56:47.975432+00:00"
+    },
+    {
+      "id": "0c26a219-042c-489e-a539-5d7d8aec6414",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2400.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-03-01",
+      "created_at": "2026-08-16T12:56:47.976271+00:00"
+    },
+    {
+      "id": "d44a4f82-92ae-4cec-853a-2ed101f7182e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 800.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-03-01",
+      "created_at": "2026-08-16T12:56:47.977119+00:00"
+    },
+    {
+      "id": "8343ee40-ee33-45c6-8930-c16ed3ebced3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-03-04",
+      "created_at": "2026-08-16T12:56:47.977984+00:00"
+    },
+    {
+      "id": "585612d9-e09e-4f38-9092-8cfb74a77d29",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-03-04",
+      "created_at": "2026-08-16T12:56:47.978902+00:00"
+    },
+    {
+      "id": "93a4b5f7-2ad6-4bd6-9f8a-875ba351eacf",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-06",
+      "created_at": "2026-08-16T12:56:47.979815+00:00"
+    },
+    {
+      "id": "2658452f-ae15-4692-9339-f2ae3e9f3a5c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 89.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-03-07",
+      "created_at": "2026-08-16T12:56:47.980697+00:00"
+    },
+    {
+      "id": "0df09fc2-d23b-4c33-80e2-447731831839",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-03-09",
+      "created_at": "2026-08-16T12:56:47.981562+00:00"
+    },
+    {
+      "id": "0ac7ab7a-9393-4dd8-bcc1-77cfbdbd7448",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-03-10",
+      "created_at": "2026-08-16T12:56:47.982450+00:00"
+    },
+    {
+      "id": "06783c3a-ebee-4e79-896e-b6478d1a56ab",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-03-10",
+      "created_at": "2026-08-16T12:56:47.983341+00:00"
+    },
+    {
+      "id": "97303a1b-0b3b-4ba4-849d-174721b8e270",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-10",
+      "created_at": "2026-08-16T12:56:47.984129+00:00"
+    },
+    {
+      "id": "ad97c254-f557-45bb-95a7-5bf04cf30b60",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 52601.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-03-11",
+      "created_at": "2026-08-16T12:56:47.984897+00:00"
+    },
+    {
+      "id": "44a174f7-4bfb-4054-9fd1-85e9e7d26ebd",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-03-12",
+      "created_at": "2026-08-16T12:56:47.985711+00:00"
+    },
+    {
+      "id": "970675b8-9701-478b-ab63-c86c295e5911",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 400.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-03-12",
+      "created_at": "2026-08-16T12:56:47.986655+00:00"
+    },
+    {
+      "id": "e6914888-e9e3-41bb-8a3d-d449fe9384c7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 719.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-13",
+      "created_at": "2026-08-16T12:56:47.987441+00:00"
+    },
+    {
+      "id": "61f4a12e-c9a8-4b9d-b8d0-168f361fc8da",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-16",
+      "created_at": "2026-08-16T12:56:47.988196+00:00"
+    },
+    {
+      "id": "bde1daa5-f948-4d2b-88a5-e44dfebc2f88",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2400.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-03-17",
+      "created_at": "2026-08-16T12:56:47.988989+00:00"
+    },
+    {
+      "id": "4f1f4fbf-5531-4105-b279-ec2aabdad283",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 18.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-03-20",
+      "created_at": "2026-08-16T12:56:47.989780+00:00"
+    },
+    {
+      "id": "8e861282-0f32-44c8-9a18-e1f0bb8f1d68",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-03-20",
+      "created_at": "2026-08-16T12:56:47.990601+00:00"
+    },
+    {
+      "id": "118aeef1-7147-4693-9902-99aff7965963",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "KIRNAKUMA",
+      "category": "Other",
+      "date": "2022-03-22",
+      "created_at": "2026-08-16T12:56:47.991374+00:00"
+    },
+    {
+      "id": "4dfe776a-320a-4157-b5ef-17df3084e716",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-03-23",
+      "created_at": "2026-08-16T12:56:47.992125+00:00"
+    },
+    {
+      "id": "f86d7067-dad7-461d-ace8-3115f348b011",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 24000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-25",
+      "created_at": "2026-08-16T12:56:47.992903+00:00"
+    },
+    {
+      "id": "c5815d89-678c-497a-959e-cb466037e577",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-26",
+      "created_at": "2026-08-16T12:56:47.993735+00:00"
+    },
+    {
+      "id": "4aeb53db-f586-4ab8-9bb2-86fc417bbb30",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-03-28",
+      "created_at": "2026-08-16T12:56:47.994522+00:00"
+    },
+    {
+      "id": "10cde33e-d9c2-4dc1-8b4b-a0a8d4888a46",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-03-31",
+      "created_at": "2026-08-16T12:56:47.995303+00:00"
+    },
+    {
+      "id": "b9d2e7e3-f94a-429c-8815-d18e9c71c009",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 992.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-04-02",
+      "created_at": "2026-08-16T12:56:47.996135+00:00"
+    },
+    {
+      "id": "69474501-33f7-4785-8be9-02298bb7cc44",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2400.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-04-04",
+      "created_at": "2026-08-16T12:56:47.996968+00:00"
+    },
+    {
+      "id": "2dd3c494-ef62-4d6b-bed3-18804755f0aa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5200.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-04-05",
+      "created_at": "2026-08-16T12:56:47.997798+00:00"
+    },
+    {
+      "id": "78e7e5f3-2cfd-41b0-8ba8-b4a31538831a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-04-06",
+      "created_at": "2026-08-16T12:56:47.998572+00:00"
+    },
+    {
+      "id": "11e8925d-b7be-4f42-8e79-ab0b251755aa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 138.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-04-07",
+      "created_at": "2026-08-16T12:56:47.999388+00:00"
+    },
+    {
+      "id": "c52b992f-27c4-49ad-838d-70f373eab993",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-04-11",
+      "created_at": "2026-08-16T12:56:48.000229+00:00"
+    },
+    {
+      "id": "383771b3-c50c-4436-bb38-e0589c659220",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 636.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-04-11",
+      "created_at": "2026-08-16T12:56:48.001044+00:00"
+    },
+    {
+      "id": "01d25bc8-1dbb-47b6-ad77-711d989d4853",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-04-16",
+      "created_at": "2026-08-16T12:56:48.001835+00:00"
+    },
+    {
+      "id": "c4e4386f-67d9-4207-99a0-3263ac0f6718",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-04-17",
+      "created_at": "2026-08-16T12:56:48.002651+00:00"
+    },
+    {
+      "id": "15f0c87f-01e7-42da-8dda-74cd4251ff65",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 17500.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-04-17",
+      "created_at": "2026-08-16T12:56:48.003465+00:00"
+    },
+    {
+      "id": "1c643a23-f225-44af-b8a1-6399c68fcb7a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 52601.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-04-21",
+      "created_at": "2026-08-16T12:56:48.004305+00:00"
+    },
+    {
+      "id": "7234cfb8-b7c4-43a4-a370-8b4399a3bed7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-04-23",
+      "created_at": "2026-08-16T12:56:48.005136+00:00"
+    },
+    {
+      "id": "eb8fe5f2-1163-42a6-a7d9-dda7b6ebad8d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5500.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-04-24",
+      "created_at": "2026-08-16T12:56:48.005945+00:00"
+    },
+    {
+      "id": "0c188241-d0dc-4389-95bf-9c404d3c3a04",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2022-04-27",
+      "created_at": "2026-08-16T12:56:48.006742+00:00"
+    },
+    {
+      "id": "ce4e565a-14b2-4325-900a-147a5d13b2bc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2400.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-04-28",
+      "created_at": "2026-08-16T12:56:48.007608+00:00"
+    },
+    {
+      "id": "dd3b73d8-8a69-48fa-9055-eac4b3d66688",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-04-29",
+      "created_at": "2026-08-16T12:56:48.008644+00:00"
+    },
+    {
+      "id": "22951e64-d485-49f2-a425-cf3f42647806",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2238.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-05-01",
+      "created_at": "2026-08-16T12:56:48.009460+00:00"
+    },
+    {
+      "id": "a0d7c10c-aa6e-4553-a0e3-9df8eb0b2476",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 928.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-05-02",
+      "created_at": "2026-08-16T12:56:48.010290+00:00"
+    },
+    {
+      "id": "eda90989-55cd-474c-a0c9-162a971b67c3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-05-04",
+      "created_at": "2026-08-16T12:56:48.011153+00:00"
+    },
+    {
+      "id": "5721627e-3f81-4164-a4cb-4f70ce171459",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-05-06",
+      "created_at": "2026-08-16T12:56:48.012023+00:00"
+    },
+    {
+      "id": "30ed0bbf-4906-42ca-a8e9-9e91142a0352",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 53912.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-05-07",
+      "created_at": "2026-08-16T12:56:48.012849+00:00"
+    },
+    {
+      "id": "204bfac2-0bfb-468a-95c6-a43fad9bcea8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-05-11",
+      "created_at": "2026-08-16T12:56:48.013697+00:00"
+    },
+    {
+      "id": "9eefbefc-f0db-44e0-bb48-e415c66d3d06",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-05-11",
+      "created_at": "2026-08-16T12:56:48.014538+00:00"
+    },
+    {
+      "id": "27d1c12e-209a-41d3-b74b-2c8e9457dc5a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-05-11",
+      "created_at": "2026-08-16T12:56:48.015393+00:00"
+    },
+    {
+      "id": "d7334ff7-e198-4078-987e-e436362adaf6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALICN",
+      "category": "Other",
+      "date": "2022-05-11",
+      "created_at": "2026-08-16T12:56:48.016277+00:00"
+    },
+    {
+      "id": "cf0c0625-e309-40cf-b1c9-52709fd73065",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-05-12",
+      "created_at": "2026-08-16T12:56:48.017119+00:00"
+    },
+    {
+      "id": "dd60ba96-e20e-4d18-8af7-1e29bc163b01",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26817.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-05-13",
+      "created_at": "2026-08-16T12:56:48.017978+00:00"
+    },
+    {
+      "id": "eae626b4-dbc6-486b-a267-244f763b8485",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 104.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-05-13",
+      "created_at": "2026-08-16T12:56:48.018853+00:00"
+    },
+    {
+      "id": "9fcfeea6-c691-4ee2-9457-4fb37493fb98",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 549.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-05-13",
+      "created_at": "2026-08-16T12:56:48.019743+00:00"
+    },
+    {
+      "id": "977d21a2-e786-4826-8c1c-4ee3ffe05586",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2879.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-05-18",
+      "created_at": "2026-08-16T12:56:48.020644+00:00"
+    },
+    {
+      "id": "3982ed89-2ebf-4d43-9c81-207309f2bb6d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-05-18",
+      "created_at": "2026-08-16T12:56:48.021519+00:00"
+    },
+    {
+      "id": "2419aacc-747d-4dad-a32a-8cd6f6c42e3c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3933.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-05-25",
+      "created_at": "2026-08-16T12:56:48.022510+00:00"
+    },
+    {
+      "id": "009de19a-5854-45a4-ad62-4af0bea519d1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-05-25",
+      "created_at": "2026-08-16T12:56:48.023492+00:00"
+    },
+    {
+      "id": "88ee7222-7b31-4f70-9ae8-9f3ce1a05599",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 298.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-05-27",
+      "created_at": "2026-08-16T12:56:48.024400+00:00"
+    },
+    {
+      "id": "a9c714ae-bc89-448b-8825-d581f1da37fb",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-05-27",
+      "created_at": "2026-08-16T12:56:48.025323+00:00"
+    },
+    {
+      "id": "ce8069f8-6f95-4e5f-a886-f8fdfa424b95",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 899.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-05-29",
+      "created_at": "2026-08-16T12:56:48.026218+00:00"
+    },
+    {
+      "id": "0a43413f-d40c-471a-985a-9f51c3460484",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-06-01",
+      "created_at": "2026-08-16T12:56:48.027202+00:00"
+    },
+    {
+      "id": "979a18db-0e2b-4cca-97ae-8ffdf919de91",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 53912.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-06-03",
+      "created_at": "2026-08-16T12:56:48.028137+00:00"
+    },
+    {
+      "id": "9c6036c4-1f8b-4e24-8cbe-ce53dcaff7b0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 832.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-06-03",
+      "created_at": "2026-08-16T12:56:48.029033+00:00"
+    },
+    {
+      "id": "d82a5c9b-5884-46bd-b09c-2d8a91fb8f35",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 290.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-06-03",
+      "created_at": "2026-08-16T12:56:48.029923+00:00"
+    },
+    {
+      "id": "10148650-1396-4226-9ab2-9164b95fe291",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-05",
+      "created_at": "2026-08-16T12:56:48.030831+00:00"
+    },
+    {
+      "id": "cdc2f1af-e2e4-4b39-8ddb-5a2ced6251d9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 87.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-06-08",
+      "created_at": "2026-08-16T12:56:48.031781+00:00"
+    },
+    {
+      "id": "cc880a7a-6705-4314-8272-90d9a32c7b4b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26282.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2022-06-09",
+      "created_at": "2026-08-16T12:56:48.032755+00:00"
+    },
+    {
+      "id": "55a7de13-c3d9-46cc-8d75-d8f7ae274c9f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 457.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-06-11",
+      "created_at": "2026-08-16T12:56:48.033724+00:00"
+    },
+    {
+      "id": "76d2215c-d669-45a5-abb1-d4aecc00e8c8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 300.0,
+      "description": "ADINATHM",
+      "category": "Other",
+      "date": "2022-06-13",
+      "created_at": "2026-08-16T12:56:48.034629+00:00"
+    },
+    {
+      "id": "6cebb356-98bc-42e8-ad94-3ac43faf0806",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-06-13",
+      "created_at": "2026-08-16T12:56:48.035545+00:00"
+    },
+    {
+      "id": "1ceff313-a2b1-4d51-ad8e-e605f8218606",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26940.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-06-13",
+      "created_at": "2026-08-16T12:56:48.036499+00:00"
+    },
+    {
+      "id": "b28eff1f-44dd-41ea-b462-63e2e8873d84",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 25000.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2022-06-13",
+      "created_at": "2026-08-16T12:56:48.037471+00:00"
+    },
+    {
+      "id": "08ed0aad-9abe-4cb9-96ff-3e7fa1202a7e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-14",
+      "created_at": "2026-08-16T12:56:48.038506+00:00"
+    },
+    {
+      "id": "f037647d-e7f1-4cd8-9dc7-af4f65de6abc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-15",
+      "created_at": "2026-08-16T12:56:48.039602+00:00"
+    },
+    {
+      "id": "40f64f12-5e48-4f15-a12f-956e0944a251",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-06-15",
+      "created_at": "2026-08-16T12:56:48.040596+00:00"
+    },
+    {
+      "id": "db0d49de-4a5e-4451-aaa9-2ed41fce638d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-17",
+      "created_at": "2026-08-16T12:56:48.041547+00:00"
+    },
+    {
+      "id": "acca01f4-de29-4420-a06f-fe8d6edba462",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 18.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-06-19",
+      "created_at": "2026-08-16T12:56:48.042508+00:00"
+    },
+    {
+      "id": "1a287462-a6da-4956-9349-bda4ac90a0e1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-20",
+      "created_at": "2026-08-16T12:56:48.043540+00:00"
+    },
+    {
+      "id": "56169649-bb35-429b-a693-701b81db85d3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-26",
+      "created_at": "2026-08-16T12:56:48.044530+00:00"
+    },
+    {
+      "id": "6aabe8e4-9be8-4160-829e-81def5447d04",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 22102.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-06-27",
+      "created_at": "2026-08-16T12:56:48.045474+00:00"
+    },
+    {
+      "id": "f674bc10-e575-44d5-8e3b-47309927f2ef",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-06-29",
+      "created_at": "2026-08-16T12:56:48.046457+00:00"
+    },
+    {
+      "id": "1ab2c149-a035-4f98-8857-52c38853c553",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-07-01",
+      "created_at": "2026-08-16T12:56:48.047417+00:00"
+    },
+    {
+      "id": "fae1ee5a-835d-4003-99fe-6d0ec1589f18",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-07-02",
+      "created_at": "2026-08-16T12:56:48.048450+00:00"
+    },
+    {
+      "id": "0dc889e8-1e3f-43c7-b971-5544e415d7ef",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 960.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-07-04",
+      "created_at": "2026-08-16T12:56:48.049538+00:00"
+    },
+    {
+      "id": "7cb7c90c-1e44-4292-be20-2b35ec60ea2b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 53712.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-07-05",
+      "created_at": "2026-08-16T12:56:48.050653+00:00"
+    },
+    {
+      "id": "25949091-9781-4aab-bdbd-b654a5227db4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-07-05",
+      "created_at": "2026-08-16T12:56:48.051706+00:00"
+    },
+    {
+      "id": "39bafc2a-2735-4e8b-875f-58ad0e2adc78",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1800.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2022-07-05",
+      "created_at": "2026-08-16T12:56:48.052748+00:00"
+    },
+    {
+      "id": "a5f8f608-4c3e-473e-bc62-60ecde0332e1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 525.0,
+      "description": "IBRAHIMK",
+      "category": "Other",
+      "date": "2022-07-07",
+      "created_at": "2026-08-16T12:56:48.053796+00:00"
+    },
+    {
+      "id": "4a6700e1-b9e2-43de-9698-a79b7be39bfc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-07-08",
+      "created_at": "2026-08-16T12:56:48.054827+00:00"
+    },
+    {
+      "id": "1f162d83-c1dc-4671-a691-1336437c0953",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-07-12",
+      "created_at": "2026-08-16T12:56:48.055901+00:00"
+    },
+    {
+      "id": "43bf9e2f-d524-4fd7-9ed1-fce941c8b369",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1450.0,
+      "description": "IBRAHIMK",
+      "category": "Other",
+      "date": "2022-07-13",
+      "created_at": "2026-08-16T12:56:48.056918+00:00"
+    },
+    {
+      "id": "992df4c7-a195-41c0-94c3-fc7e8a2fc52c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-07-16",
+      "created_at": "2026-08-16T12:56:48.057947+00:00"
+    },
+    {
+      "id": "1fe96868-a5d7-4c29-840e-a99a5fd62248",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 700.0,
+      "description": "ISUFSABA",
+      "category": "Other",
+      "date": "2022-07-17",
+      "created_at": "2026-08-16T12:56:48.058984+00:00"
+    },
+    {
+      "id": "9594ec18-4166-437a-97af-d8b57b9df774",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "ISUFSABA",
+      "category": "Other",
+      "date": "2022-07-17",
+      "created_at": "2026-08-16T12:56:48.060007+00:00"
+    },
+    {
+      "id": "a5a277ae-a6df-4027-8759-fe0662f0c486",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-07-21",
+      "created_at": "2026-08-16T12:56:48.061040+00:00"
+    },
+    {
+      "id": "da87bec0-34ac-4f30-af82-536d1f219b71",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 496.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-07-23",
+      "created_at": "2026-08-16T12:56:48.062060+00:00"
+    },
+    {
+      "id": "272ed69a-4716-4f76-89b9-e364120cdc4d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-07-28",
+      "created_at": "2026-08-16T12:56:48.063099+00:00"
+    },
+    {
+      "id": "ba54fd62-9cf2-44f4-a861-d7bd16f969e2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 160000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-07-29",
+      "created_at": "2026-08-16T12:56:48.064169+00:00"
+    },
+    {
+      "id": "ea19bf11-b70f-4e1f-a3b7-36a8aa544df9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1038.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-08-01",
+      "created_at": "2026-08-16T12:56:48.065243+00:00"
+    },
+    {
+      "id": "159c6af6-a8f0-4105-a9ef-b616de7b0e74",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 627.0,
+      "description": "DOMINOSP",
+      "category": "Food",
+      "date": "2022-08-01",
+      "created_at": "2026-08-16T12:56:48.066306+00:00"
+    },
+    {
+      "id": "0800ddc1-6caf-4d4e-a3ea-50c499743a44",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 114.0,
+      "description": "DOMINOSP",
+      "category": "Food",
+      "date": "2022-08-01",
+      "created_at": "2026-08-16T12:56:48.069387+00:00"
+    },
+    {
+      "id": "2b466bd0-1b70-45f8-a4c2-21053461e628",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-08-01",
+      "created_at": "2026-08-16T12:56:48.070500+00:00"
+    },
+    {
+      "id": "6a6ba44a-bb05-4297-9ed8-fcf468180e82",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-08-02",
+      "created_at": "2026-08-16T12:56:48.071625+00:00"
+    },
+    {
+      "id": "c4959686-11c3-458a-b752-5ac53d15aaa3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 53912.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-08-02",
+      "created_at": "2026-08-16T12:56:48.072777+00:00"
+    },
+    {
+      "id": "278a70f8-11c1-422a-abb0-c936a281ddd4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1120.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-08-03",
+      "created_at": "2026-08-16T12:56:48.073876+00:00"
+    },
+    {
+      "id": "6d9f720b-7d4c-49ba-9cb5-b797af3799aa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-08-03",
+      "created_at": "2026-08-16T12:56:48.075235+00:00"
+    },
+    {
+      "id": "0cddfdf3-f457-434e-9bed-e353ee583969",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-08-06",
+      "created_at": "2026-08-16T12:56:48.076326+00:00"
+    },
+    {
+      "id": "e6932370-7213-4d9f-a265-71077c9d83bd",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-08-06",
+      "created_at": "2026-08-16T12:56:48.077408+00:00"
+    },
+    {
+      "id": "fbe1547f-456c-4f5e-9dfd-f56a582eb1b5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 422.0,
+      "description": "IBRAHIMK",
+      "category": "Other",
+      "date": "2022-08-07",
+      "created_at": "2026-08-16T12:56:48.078538+00:00"
+    },
+    {
+      "id": "33415aad-66ae-4801-ba26-b5ce2abffe3b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-08-07",
+      "created_at": "2026-08-16T12:56:48.079631+00:00"
+    },
+    {
+      "id": "6cc7703a-4f70-4b5f-8732-515dcd19fb26",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-08-07",
+      "created_at": "2026-08-16T12:56:48.080936+00:00"
+    },
+    {
+      "id": "f6a6875d-9dd3-4ba0-aa12-1037710f2179",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-08-07",
+      "created_at": "2026-08-16T12:56:48.082084+00:00"
+    },
+    {
+      "id": "2250f1bc-06c6-479c-a31e-33ea5aa4ec16",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-08-11",
+      "created_at": "2026-08-16T12:56:48.083373+00:00"
+    },
+    {
+      "id": "222b3fdf-5023-42bb-826e-04a9a7f9d285",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-08-12",
+      "created_at": "2026-08-16T12:56:48.084539+00:00"
+    },
+    {
+      "id": "4d47435c-5cfd-4e25-a9c5-e80b096864ab",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 382.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-08-14",
+      "created_at": "2026-08-16T12:56:48.086018+00:00"
+    },
+    {
+      "id": "e4202568-d553-4b33-81cd-bc2c995ddf4c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 719.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-08-17",
+      "created_at": "2026-08-16T12:56:48.087269+00:00"
+    },
+    {
+      "id": "022c2305-b46e-43e9-9c4a-3507467d5667",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-08-17",
+      "created_at": "2026-08-16T12:56:48.088532+00:00"
+    },
+    {
+      "id": "2c03575e-e3b4-41da-9dbb-7d4e97ebb96d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "NINECITY",
+      "category": "Entertainment",
+      "date": "2022-08-20",
+      "created_at": "2026-08-16T12:56:48.089823+00:00"
+    },
+    {
+      "id": "ca846999-4618-4920-8f4a-eb524ced5029",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2022-08-22",
+      "created_at": "2026-08-16T12:56:48.091133+00:00"
+    },
+    {
+      "id": "23393082-1a97-4d3b-a9d3-9c2a0aa41d2c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 938.0,
+      "description": "KOTAKGEN",
+      "category": "Other",
+      "date": "2022-08-22",
+      "created_at": "2026-08-16T12:56:48.092475+00:00"
+    },
+    {
+      "id": "e244f195-05c0-472c-84e0-3898223b0bc8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 938.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-08-22",
+      "created_at": "2026-08-16T12:56:48.093745+00:00"
+    },
+    {
+      "id": "d96643bd-0a2b-47bf-8183-fc1d17a3ad40",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1200.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-08-23",
+      "created_at": "2026-08-16T12:56:48.095075+00:00"
+    },
+    {
+      "id": "25ad965e-2a8c-41f1-bb0e-d1eb96e61a97",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-08-23",
+      "created_at": "2026-08-16T12:56:48.096366+00:00"
+    },
+    {
+      "id": "01f9b340-fa92-4904-8836-937ee341109d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 360000.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-08-26",
+      "created_at": "2026-08-16T12:56:48.097685+00:00"
+    },
+    {
+      "id": "440f7a75-64e0-44a0-b28c-f4f1d84078ae",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1980.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-08-29",
+      "created_at": "2026-08-16T12:56:48.098911+00:00"
+    },
+    {
+      "id": "fb7d1c4f-bdce-4feb-9838-a0e29b31dc68",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 53912.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-09-01",
+      "created_at": "2026-08-16T12:56:48.100154+00:00"
+    },
+    {
+      "id": "a1a6ae47-cefc-416a-a6f2-8f0a973cb740",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-09-01",
+      "created_at": "2026-08-16T12:56:48.101377+00:00"
+    },
+    {
+      "id": "db316bda-c630-4fc6-9526-749dd82671f8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-09-02",
+      "created_at": "2026-08-16T12:56:48.102586+00:00"
+    },
+    {
+      "id": "f5c0ad1d-5e0f-4a34-975e-d56ac90ebebb",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 530.0,
+      "description": "BAJAJFIN",
+      "category": "Other",
+      "date": "2022-09-02",
+      "created_at": "2026-08-16T12:56:48.103900+00:00"
+    },
+    {
+      "id": "4c62defc-2774-43b9-ba66-f064feb58c0a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 980.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-09-03",
+      "created_at": "2026-08-16T12:56:48.105348+00:00"
+    },
+    {
+      "id": "942e8820-7f32-40b9-9490-30bddab11e23",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 6400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-09-05",
+      "created_at": "2026-08-16T12:56:48.106657+00:00"
+    },
+    {
+      "id": "59b8122c-f685-4185-a3b6-b87968e3c0cc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 300000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-09-05",
+      "created_at": "2026-08-16T12:56:48.107897+00:00"
+    },
+    {
+      "id": "ed6e7f91-ab92-4641-93e0-f02aba6629c5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-09-05",
+      "created_at": "2026-08-16T12:56:48.109155+00:00"
+    },
+    {
+      "id": "e0dd2da0-c8ce-446d-a667-b3d04f6aada5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 14000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-09-06",
+      "created_at": "2026-08-16T12:56:48.110508+00:00"
+    },
+    {
+      "id": "043ccd0f-fc31-41f7-90d7-be5f34f8eae6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1737.01,
+      "description": "1MGHEALT",
+      "category": "Health",
+      "date": "2022-09-07",
+      "created_at": "2026-08-16T12:56:48.111863+00:00"
+    },
+    {
+      "id": "ed237eaa-e44e-455d-89ec-ecb6a37c8afc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 191.39,
+      "description": "1MGHEALT",
+      "category": "Health",
+      "date": "2022-09-08",
+      "created_at": "2026-08-16T12:56:48.113207+00:00"
+    },
+    {
+      "id": "3d3e8737-d5d0-4c6f-a92b-184c9ab669c5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 148.53,
+      "description": "1MGHEALT",
+      "category": "Health",
+      "date": "2022-09-09",
+      "created_at": "2026-08-16T12:56:48.114474+00:00"
+    },
+    {
+      "id": "2f9d239d-abe8-4873-aa08-42b565d81016",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 553.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-09-11",
+      "created_at": "2026-08-16T12:56:48.115754+00:00"
+    },
+    {
+      "id": "f86db206-aae6-473a-96c8-8c7e9d85fb2a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1200.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-09-11",
+      "created_at": "2026-08-16T12:56:48.117173+00:00"
+    },
+    {
+      "id": "fd916b46-830b-4acc-9902-4fdf45ec5da4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 84.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-09-12",
+      "created_at": "2026-08-16T12:56:48.118566+00:00"
+    },
+    {
+      "id": "4eda32ca-12ae-4b51-9e68-a7e71fb67d06",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-09-12",
+      "created_at": "2026-08-16T12:56:48.119915+00:00"
+    },
+    {
+      "id": "a82ed302-a24f-4db0-be53-0c84b78a13e8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-09-17",
+      "created_at": "2026-08-16T12:56:48.121303+00:00"
+    },
+    {
+      "id": "05e7c86f-af06-4b36-a36c-d3d4cfd8a930",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-09-20",
+      "created_at": "2026-08-16T12:56:48.122670+00:00"
+    },
+    {
+      "id": "70ba99ff-062a-4a96-b4f3-31a81f51d17a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2.5,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-09-20",
+      "created_at": "2026-08-16T12:56:48.123969+00:00"
+    },
+    {
+      "id": "640d51ed-fea5-4aac-99d0-d33910f9ec2e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5500.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-09-22",
+      "created_at": "2026-08-16T12:56:48.125338+00:00"
+    },
+    {
+      "id": "f4f170fe-9e00-43c2-ab8c-be05b91e1532",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-09-23",
+      "created_at": "2026-08-16T12:56:48.126721+00:00"
+    },
+    {
+      "id": "82c76efb-bea6-4d31-90f8-c1b38bf233c0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 18.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-09-24",
+      "created_at": "2026-08-16T12:56:48.128180+00:00"
+    },
+    {
+      "id": "3aa498fd-7bc9-42af-9a02-186f28007928",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-09-28",
+      "created_at": "2026-08-16T12:56:48.129540+00:00"
+    },
+    {
+      "id": "a74e79a0-a723-44b6-93e7-b31578f83a49",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 37000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-09-30",
+      "created_at": "2026-08-16T12:56:48.130928+00:00"
+    },
+    {
+      "id": "9b7a9d4d-9e16-436f-8533-479818f7a11b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 53912.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-09-30",
+      "created_at": "2026-08-16T12:56:48.132333+00:00"
+    },
+    {
+      "id": "99e3fa7e-ad89-4c2f-b1d6-68a30eb8f4ac",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 980.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-10-01",
+      "created_at": "2026-08-16T12:56:48.133782+00:00"
+    },
+    {
+      "id": "d7a8f3e0-eed7-47d0-871a-dc0489539a58",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-10-03",
+      "created_at": "2026-08-16T12:56:48.135231+00:00"
+    },
+    {
+      "id": "8fccbca7-a931-4ea9-a2fd-bb11087ac573",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-10-03",
+      "created_at": "2026-08-16T12:56:48.136580+00:00"
+    },
+    {
+      "id": "f6b96adf-c43f-4c87-9a66-e7cf4b1cfe62",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5200.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-10-03",
+      "created_at": "2026-08-16T12:56:48.138012+00:00"
+    },
+    {
+      "id": "6e72f678-b282-41dd-9e89-b265c9be3826",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 36000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-10-03",
+      "created_at": "2026-08-16T12:56:48.139497+00:00"
+    },
+    {
+      "id": "c9e1d7cf-87b5-4781-a99c-bed885831168",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-10-04",
+      "created_at": "2026-08-16T12:56:48.140896+00:00"
+    },
+    {
+      "id": "b4cb3889-2d5d-4152-92b4-858a965eb63d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-10-09",
+      "created_at": "2026-08-16T12:56:48.142311+00:00"
+    },
+    {
+      "id": "28aa46af-5205-4107-8f64-c245d21e022b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 97.02,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-10-12",
+      "created_at": "2026-08-16T12:56:48.143699+00:00"
+    },
+    {
+      "id": "6d6490c6-7f58-479e-98dc-04a6383371ab",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 145.0,
+      "description": "MAHARANI",
+      "category": "Other",
+      "date": "2022-10-15",
+      "created_at": "2026-08-16T12:56:48.145106+00:00"
+    },
+    {
+      "id": "f04b2471-dd27-4335-82ca-1c5c516c2d6d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-10-16",
+      "created_at": "2026-08-16T12:56:48.146508+00:00"
+    },
+    {
+      "id": "ba92654d-ccd1-4ad5-b0b2-8f352c637805",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-10-18",
+      "created_at": "2026-08-16T12:56:48.147982+00:00"
+    },
+    {
+      "id": "fa8bb6e0-76c7-403f-960e-d445c805236f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-10-23",
+      "created_at": "2026-08-16T12:56:48.149460+00:00"
+    },
+    {
+      "id": "683d8635-1fb8-4382-9800-0a5e5b32ccb7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-10-26",
+      "created_at": "2026-08-16T12:56:48.150985+00:00"
+    },
+    {
+      "id": "33bfc0e3-faa8-49f0-a18f-55d46334f2f1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5361.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-10-27",
+      "created_at": "2026-08-16T12:56:48.152554+00:00"
+    },
+    {
+      "id": "d9197bf6-7452-418b-8000-fd12484d683c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 189.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-10-28",
+      "created_at": "2026-08-16T12:56:48.154086+00:00"
+    },
+    {
+      "id": "f371669f-a755-4d3c-9120-38f9eebeaf5a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-10-31",
+      "created_at": "2026-08-16T12:56:48.155902+00:00"
+    },
+    {
+      "id": "8f3e9d94-6168-4381-9d35-d8dd9ddb7b5e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 622.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-11-01",
+      "created_at": "2026-08-16T12:56:48.157336+00:00"
+    },
+    {
+      "id": "a784b979-2803-4f07-9715-1ec0a773588a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 549.0,
+      "description": "AMAZONPAY",
+      "category": "Other",
+      "date": "2022-11-01",
+      "created_at": "2026-08-16T12:56:48.158747+00:00"
+    },
+    {
+      "id": "b6107dd9-75a3-40fc-aa97-fce89ce56820",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 41699.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-11-03",
+      "created_at": "2026-08-16T12:56:48.160172+00:00"
+    },
+    {
+      "id": "9b153a1e-fef6-436b-aa00-6bbc86ef8865",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-11-03",
+      "created_at": "2026-08-16T12:56:48.161704+00:00"
+    },
+    {
+      "id": "ed54e57b-e7b2-4151-9146-03751c00bdd1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-11-03",
+      "created_at": "2026-08-16T12:56:48.163248+00:00"
+    },
+    {
+      "id": "884686da-59e6-495c-9b96-caa0eed07205",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 805.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-11-04",
+      "created_at": "2026-08-16T12:56:48.164739+00:00"
+    },
+    {
+      "id": "01078854-86d4-4538-aa09-26c5f045a61c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-11-06",
+      "created_at": "2026-08-16T12:56:48.166360+00:00"
+    },
+    {
+      "id": "a491b163-03c4-469d-8b89-9b3fa148e126",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 666.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-11-10",
+      "created_at": "2026-08-16T12:56:48.167967+00:00"
+    },
+    {
+      "id": "4bcd7987-8f17-4e0f-9c90-f197133cbda8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-11-11",
+      "created_at": "2026-08-16T12:56:48.169575+00:00"
+    },
+    {
+      "id": "6df81094-acac-4b97-948b-0ae214fb6f19",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-11-14",
+      "created_at": "2026-08-16T12:56:48.171187+00:00"
+    },
+    {
+      "id": "4c280ff9-3131-4564-823b-90cb8079567e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "NANDISHM",
+      "category": "Other",
+      "date": "2022-11-15",
+      "created_at": "2026-08-16T12:56:48.172742+00:00"
+    },
+    {
+      "id": "f25b596d-4d0d-4f63-afa9-7ce301f20a3f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 6099.0,
+      "description": "NANDISHM",
+      "category": "Other",
+      "date": "2022-11-15",
+      "created_at": "2026-08-16T12:56:48.174259+00:00"
+    },
+    {
+      "id": "35960f78-e698-44e8-a966-4494477cc261",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 900.0,
+      "description": "NANDISHM",
+      "category": "Other",
+      "date": "2022-11-15",
+      "created_at": "2026-08-16T12:56:48.175846+00:00"
+    },
+    {
+      "id": "4586cbad-7287-41e5-aea5-1ceb82f65da4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 30919.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-11-17",
+      "created_at": "2026-08-16T12:56:48.177474+00:00"
+    },
+    {
+      "id": "1f35a7e9-3cc5-47a5-af2d-8019fd32f8f6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 132.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-11-17",
+      "created_at": "2026-08-16T12:56:48.179068+00:00"
+    },
+    {
+      "id": "a4e27ec7-e6be-417f-96ff-7aefcb1b69b8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 700.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-11-18",
+      "created_at": "2026-08-16T12:56:48.180698+00:00"
+    },
+    {
+      "id": "4dae1e1a-3019-4d10-86cd-ba2bc6ad49e6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-11-19",
+      "created_at": "2026-08-16T12:56:48.182345+00:00"
+    },
+    {
+      "id": "45d96113-1952-4623-8718-8d7aa40ebf74",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 493.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-11-21",
+      "created_at": "2026-08-16T12:56:48.183943+00:00"
+    },
+    {
+      "id": "7479db31-5ae3-45bb-93cb-da1a8bed5a90",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 424.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-11-22",
+      "created_at": "2026-08-16T12:56:48.185555+00:00"
+    },
+    {
+      "id": "c5e3c30e-23a7-48cb-9fe4-e2de5c10c9ae",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 33117.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-11-24",
+      "created_at": "2026-08-16T12:56:48.187235+00:00"
+    },
+    {
+      "id": "9ae3f143-94d6-4174-b1fc-dacb2e6630b8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-11-24",
+      "created_at": "2026-08-16T12:56:48.188909+00:00"
+    },
+    {
+      "id": "ab8f18ce-887a-422f-8658-f450f0cc0aea",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-11-24",
+      "created_at": "2026-08-16T12:56:48.190777+00:00"
+    },
+    {
+      "id": "49313f22-2842-4786-b82a-4b086743e722",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4400.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2022-11-25",
+      "created_at": "2026-08-16T12:56:48.192718+00:00"
+    },
+    {
+      "id": "48f7962d-3b2e-4a30-a219-3fe512685f36",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3030.0,
+      "description": "MOMAHADHU",
+      "category": "Other",
+      "date": "2022-11-28",
+      "created_at": "2026-08-16T12:56:48.194353+00:00"
+    },
+    {
+      "id": "608a4ecf-817f-4061-b990-d77045383ce2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 41299.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-12-01",
+      "created_at": "2026-08-16T12:56:48.195951+00:00"
+    },
+    {
+      "id": "20a3c2ff-9a37-4e0d-916f-c2c8758c859a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-12-01",
+      "created_at": "2026-08-16T12:56:48.197530+00:00"
+    },
+    {
+      "id": "c49faa9f-4175-411a-9b40-a2cf068d98ba",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2022-12-02",
+      "created_at": "2026-08-16T12:56:48.199099+00:00"
+    },
+    {
+      "id": "d2d17d59-c800-41cc-9354-2fee7622646f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2022-12-03",
+      "created_at": "2026-08-16T12:56:48.200689+00:00"
+    },
+    {
+      "id": "8557f2ca-c89d-42e4-8598-9227cf4e7264",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 420.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2022-12-03",
+      "created_at": "2026-08-16T12:56:48.202309+00:00"
+    },
+    {
+      "id": "5ee32d39-48da-4aae-ba2a-82b6712d0e42",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "ASGARALI",
+      "category": "Other",
+      "date": "2022-12-04",
+      "created_at": "2026-08-16T12:56:48.204041+00:00"
+    },
+    {
+      "id": "1c97c8d5-2e43-43ea-a48b-ec1e96d85532",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4570.0,
+      "description": "ASGARALI",
+      "category": "Other",
+      "date": "2022-12-04",
+      "created_at": "2026-08-16T12:56:48.205654+00:00"
+    },
+    {
+      "id": "5243c8e1-548d-4c5c-b7f2-4f84eaa8813b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 123.2,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-12-05",
+      "created_at": "2026-08-16T12:56:48.207370+00:00"
+    },
+    {
+      "id": "8f5f64d3-d23a-4c5f-908b-e454c9d226ef",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2022-12-05",
+      "created_at": "2026-08-16T12:56:48.209001+00:00"
+    },
+    {
+      "id": "511c806c-173e-48e1-98a1-b2cab7037f2b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-12-06",
+      "created_at": "2026-08-16T12:56:48.210657+00:00"
+    },
+    {
+      "id": "bc6530d5-46ee-42ea-94b3-4456daa00dcb",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 399.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2022-12-13",
+      "created_at": "2026-08-16T12:56:48.212380+00:00"
+    },
+    {
+      "id": "e7972e35-66ef-4984-97ba-bf02227e4f90",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "HUCHCHAPP",
+      "category": "Other",
+      "date": "2022-12-13",
+      "created_at": "2026-08-16T12:56:48.214129+00:00"
+    },
+    {
+      "id": "53b9402b-a2eb-45df-8579-2fbc16c2155d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2999.0,
+      "description": "HUCHCHAPP",
+      "category": "Other",
+      "date": "2022-12-13",
+      "created_at": "2026-08-16T12:56:48.215905+00:00"
+    },
+    {
+      "id": "2630c8ee-7779-460f-8142-752c886da6ca",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 199.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2022-12-14",
+      "created_at": "2026-08-16T12:56:48.217562+00:00"
+    },
+    {
+      "id": "21a9542d-8983-4b38-825c-0a2ea6b33ba2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "BHIMANAGO",
+      "category": "Other",
+      "date": "2022-12-14",
+      "created_at": "2026-08-16T12:56:48.219315+00:00"
+    },
+    {
+      "id": "633cea23-264c-49f4-9d7c-f445ee7ef4ae",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1300.0,
+      "description": "BHIMANAGO",
+      "category": "Other",
+      "date": "2022-12-14",
+      "created_at": "2026-08-16T12:56:48.221074+00:00"
+    },
+    {
+      "id": "0505b99f-1f65-49dd-ab20-ce643ec7bfb3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1300.0,
+      "description": "MALATESH",
+      "category": "Other",
+      "date": "2022-12-14",
+      "created_at": "2026-08-16T12:56:48.222961+00:00"
+    },
+    {
+      "id": "3d94970c-9e5d-4a58-b577-5319e2266375",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1300.0,
+      "description": "SHIVANAND",
+      "category": "Other",
+      "date": "2022-12-16",
+      "created_at": "2026-08-16T12:56:48.224740+00:00"
+    },
+    {
+      "id": "d0eaa934-1e55-4dd9-aa96-f974673574ba",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 23000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-12-16",
+      "created_at": "2026-08-16T12:56:48.226472+00:00"
+    },
+    {
+      "id": "81b93c3c-98ef-4794-969a-667edb318966",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1300.0,
+      "description": "HANAMANTH",
+      "category": "Other",
+      "date": "2022-12-20",
+      "created_at": "2026-08-16T12:56:48.228162+00:00"
+    },
+    {
+      "id": "1ec9dd6a-25ef-4feb-bcf9-34439b212e93",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200.0,
+      "description": "RAHILMAN",
+      "category": "Other",
+      "date": "2022-12-21",
+      "created_at": "2026-08-16T12:56:48.229872+00:00"
+    },
+    {
+      "id": "e1520de3-3a8d-46f1-8021-766783ccb6fb",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-12-21",
+      "created_at": "2026-08-16T12:56:48.231568+00:00"
+    },
+    {
+      "id": "7dc9c7dd-19cc-4dd8-9d3e-a4aa3eaa2c1d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5.0,
+      "description": "SAGAR",
+      "category": "Other",
+      "date": "2022-12-21",
+      "created_at": "2026-08-16T12:56:48.233316+00:00"
+    },
+    {
+      "id": "a2f83b32-6235-4e77-80e8-0ee761c8f314",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4000.0,
+      "description": "MOHAMMEDT",
+      "category": "Other",
+      "date": "2022-12-22",
+      "created_at": "2026-08-16T12:56:48.235178+00:00"
+    },
+    {
+      "id": "a909d484-e1a9-44c5-a566-17d3bd9ff914",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2022-12-24",
+      "created_at": "2026-08-16T12:56:48.236926+00:00"
+    },
+    {
+      "id": "e37270e4-32bd-4df0-90c0-d29fc3fbd847",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-12-24",
+      "created_at": "2026-08-16T12:56:48.238681+00:00"
+    },
+    {
+      "id": "1f6513b3-a621-4ede-b6f1-d24ae8d10709",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1740.0,
+      "description": "RANGOL|S",
+      "category": "Other",
+      "date": "2022-12-24",
+      "created_at": "2026-08-16T12:56:48.240545+00:00"
+    },
+    {
+      "id": "303183c6-0c3e-4125-a600-9bf61579449d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2022-12-29",
+      "created_at": "2026-08-16T12:56:48.242265+00:00"
+    },
+    {
+      "id": "5b7b346a-eccc-4952-821e-1b01f226085f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 41699.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2022-12-31",
+      "created_at": "2026-08-16T12:56:48.243973+00:00"
+    },
+    {
+      "id": "6d871fdf-917c-4de8-b0e2-45f6d9efd9d7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5.0,
+      "description": "MEHTAMOH",
+      "category": "Other",
+      "date": "2023-01-01",
+      "created_at": "2026-08-16T12:56:48.245715+00:00"
+    },
+    {
+      "id": "1ff85757-42c7-413b-ad63-5a410dab565a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 6005.0,
+      "description": "MEHTAMOH",
+      "category": "Other",
+      "date": "2023-01-01",
+      "created_at": "2026-08-16T12:56:48.247473+00:00"
+    },
+    {
+      "id": "4ef8ebf0-8050-4800-b992-b15572728067",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-01-03",
+      "created_at": "2026-08-16T12:56:48.249216+00:00"
+    },
+    {
+      "id": "9a7b1c91-cde6-49af-8a35-61530539669b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-01-04",
+      "created_at": "2026-08-16T12:56:48.251074+00:00"
+    },
+    {
+      "id": "4134fe1c-2eec-4096-8f1d-322d8922c398",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5400.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2023-01-05",
+      "created_at": "2026-08-16T12:56:48.252906+00:00"
+    },
+    {
+      "id": "53e1af88-bbe4-46af-9298-eaf97127b9d8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 202.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-01-07",
+      "created_at": "2026-08-16T12:56:48.254759+00:00"
+    },
+    {
+      "id": "99312f7c-4610-422e-aad9-c429913eefaf",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-01-07",
+      "created_at": "2026-08-16T12:56:48.256620+00:00"
+    },
+    {
+      "id": "7c008a26-777e-4b9d-9323-a0de32478089",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 400.0,
+      "description": "SAIDUSABI",
+      "category": "Other",
+      "date": "2023-01-10",
+      "created_at": "2026-08-16T12:56:48.258456+00:00"
+    },
+    {
+      "id": "c07be848-2601-4aca-8be2-0c0b74569b92",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 6000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-01-10",
+      "created_at": "2026-08-16T12:56:48.260305+00:00"
+    },
+    {
+      "id": "2993edf7-586d-4a49-8e32-9ca000cc376d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3450.0,
+      "description": "MADANLAL",
+      "category": "Other",
+      "date": "2023-01-17",
+      "created_at": "2026-08-16T12:56:48.262173+00:00"
+    },
+    {
+      "id": "10a05c8c-4b3c-4090-9b8f-0e41333476a3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3000.0,
+      "description": "PRAKASHK",
+      "category": "Other",
+      "date": "2023-01-17",
+      "created_at": "2026-08-16T12:56:48.264042+00:00"
+    },
+    {
+      "id": "274d26aa-0e21-4688-915a-bdfe9d49459d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11000.0,
+      "description": "MOHAMMED",
+      "category": "Other",
+      "date": "2023-01-17",
+      "created_at": "2026-08-16T12:56:48.265946+00:00"
+    },
+    {
+      "id": "1c9cb43f-c445-4378-9978-9cb33d447e4e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2023-01-17",
+      "created_at": "2026-08-16T12:56:48.267893+00:00"
+    },
+    {
+      "id": "87437506-f4ba-42fd-ab92-dad0cda1b053",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 600.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2023-01-17",
+      "created_at": "2026-08-16T12:56:48.269775+00:00"
+    },
+    {
+      "id": "60d93674-be92-430c-9ed0-010e57d4bb8b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-01-18",
+      "created_at": "2026-08-16T12:56:48.271663+00:00"
+    },
+    {
+      "id": "c097b139-90d5-47cb-973f-82435c183df9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-01-19",
+      "created_at": "2026-08-16T12:56:48.273592+00:00"
+    },
+    {
+      "id": "d1c98aed-d436-44ad-9c9b-be0c3b6e46f2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "CHANDRAKA",
+      "category": "Other",
+      "date": "2023-01-23",
+      "created_at": "2026-08-16T12:56:48.275398+00:00"
+    },
+    {
+      "id": "e5aec318-ceda-4843-aeca-eb397cdd2d8d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2800.0,
+      "description": "CHANDRAKA",
+      "category": "Other",
+      "date": "2023-01-23",
+      "created_at": "2026-08-16T12:56:48.277214+00:00"
+    },
+    {
+      "id": "cbb65ad0-87e0-4ea8-8592-805824938afa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "PRATIKC",
+      "category": "Other",
+      "date": "2023-01-23",
+      "created_at": "2026-08-16T12:56:48.279126+00:00"
+    },
+    {
+      "id": "b3d034dd-de7a-49fb-accf-fc2a113f87ff",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-01-24",
+      "created_at": "2026-08-16T12:56:48.280989+00:00"
+    },
+    {
+      "id": "f69eb48f-90d1-453a-b3eb-1794319584e5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "JESARAMG",
+      "category": "Other",
+      "date": "2023-01-25",
+      "created_at": "2026-08-16T12:56:48.282925+00:00"
+    },
+    {
+      "id": "b2e3b721-23b5-4e2a-a793-495a68cec411",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 700.0,
+      "description": "JESARAMG",
+      "category": "Other",
+      "date": "2023-01-25",
+      "created_at": "2026-08-16T12:56:48.284751+00:00"
+    },
+    {
+      "id": "946b23f0-4e72-4c6e-a21c-4896ce1c960f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-01-27",
+      "created_at": "2026-08-16T12:56:48.287156+00:00"
+    },
+    {
+      "id": "70eadbce-1d4d-4193-ad3d-9d00f6874d4b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 290.0,
+      "description": "RAVIKUMAR",
+      "category": "Other",
+      "date": "2023-01-27",
+      "created_at": "2026-08-16T12:56:48.289144+00:00"
+    },
+    {
+      "id": "85018f7e-0c7e-4ec8-8e2a-ee40656fbddd",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 324.0,
+      "description": "UTTAMRAJ",
+      "category": "Other",
+      "date": "2023-01-27",
+      "created_at": "2026-08-16T12:56:48.291041+00:00"
+    },
+    {
+      "id": "1a5b5482-1bed-4edb-be97-719f554be865",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 148.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-01-29",
+      "created_at": "2026-08-16T12:56:48.292905+00:00"
+    },
+    {
+      "id": "07bab3af-8928-4482-8bfe-a1a5a174895e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "SANGALLI",
+      "category": "Other",
+      "date": "2023-01-30",
+      "created_at": "2026-08-16T12:56:48.294750+00:00"
+    },
+    {
+      "id": "cba4694d-8d7f-45ff-8cb8-0cef832f003c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4570.0,
+      "description": "ASGARALI",
+      "category": "Other",
+      "date": "2023-01-31",
+      "created_at": "2026-08-16T12:56:48.296654+00:00"
+    },
+    {
+      "id": "d0c0a0fb-f828-4f71-b66b-b19ee04ae2af",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1430.0,
+      "description": "ASGARALI",
+      "category": "Other",
+      "date": "2023-01-31",
+      "created_at": "2026-08-16T12:56:48.298635+00:00"
+    },
+    {
+      "id": "100d4ba7-25d5-465a-b00f-14d83dcbb9b1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-01-31",
+      "created_at": "2026-08-16T12:56:48.300660+00:00"
+    },
+    {
+      "id": "1a3623dd-c09d-448e-8d86-2294030643ff",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-01-31",
+      "created_at": "2026-08-16T12:56:48.302630+00:00"
+    },
+    {
+      "id": "2df382cc-7c1d-4900-a6d3-56b1f5f849b3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-01-31",
+      "created_at": "2026-08-16T12:56:48.304661+00:00"
+    },
+    {
+      "id": "bdcac008-eee1-44f6-b0e6-1a26bd92eb4e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 476.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-02-01",
+      "created_at": "2026-08-16T12:56:48.306696+00:00"
+    },
+    {
+      "id": "6c761722-06bf-457c-8591-852f60749a17",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 260.0,
+      "description": "SIMABAYl",
+      "category": "Other",
+      "date": "2023-02-02",
+      "created_at": "2026-08-16T12:56:48.308639+00:00"
+    },
+    {
+      "id": "1540feb0-0963-4dc2-9d29-c2e9d2af5ad2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-02-03",
+      "created_at": "2026-08-16T12:56:48.310560+00:00"
+    },
+    {
+      "id": "9b1bd7cb-ad34-496c-9346-83029ae68801",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 43236.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-02-03",
+      "created_at": "2026-08-16T12:56:48.312692+00:00"
+    },
+    {
+      "id": "2ab3c164-50b5-48e4-9376-361aa2c46460",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 374.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-02-03",
+      "created_at": "2026-08-16T12:56:48.314722+00:00"
+    },
+    {
+      "id": "0a7b1072-70a8-4998-8c12-3ee4527cdb72",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 333.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-02-05",
+      "created_at": "2026-08-16T12:56:48.316757+00:00"
+    },
+    {
+      "id": "234ac197-f2de-40e3-8479-4a729d3ce1a4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 16000.0,
+      "description": "ABDULHAME",
+      "category": "Other",
+      "date": "2023-02-06",
+      "created_at": "2026-08-16T12:56:48.319070+00:00"
+    },
+    {
+      "id": "07b99211-4fe2-40b2-be78-896fb15d5488",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-02-08",
+      "created_at": "2026-08-16T12:56:48.321008+00:00"
+    },
+    {
+      "id": "8ccfac81-91ea-4a1b-8dd1-10b0112a5c99",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-02-08",
+      "created_at": "2026-08-16T12:56:48.323041+00:00"
+    },
+    {
+      "id": "d35ab5ff-8dd0-4e10-a498-9902a6e99849",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 101.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-02-09",
+      "created_at": "2026-08-16T12:56:48.325131+00:00"
+    },
+    {
+      "id": "4adbf873-484e-4d13-9812-879fa5c8f1eb",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-02-09",
+      "created_at": "2026-08-16T12:56:48.327136+00:00"
+    },
+    {
+      "id": "83cec04f-7448-43ce-b419-a270739f41cf",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-02-10",
+      "created_at": "2026-08-16T12:56:48.329225+00:00"
+    },
+    {
+      "id": "f680f6f0-1c0b-4464-99b4-b84e81b0ef75",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-02-13",
+      "created_at": "2026-08-16T12:56:48.331295+00:00"
+    },
+    {
+      "id": "b69e358d-6784-4f02-a16a-8cf5baa0015b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-02-16",
+      "created_at": "2026-08-16T12:56:48.333360+00:00"
+    },
+    {
+      "id": "ec26c1f1-4a71-4b72-8dc9-4efa4adb4644",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-02-16",
+      "created_at": "2026-08-16T12:56:48.335444+00:00"
+    },
+    {
+      "id": "1822a3f9-3a95-42ef-9ea3-c5ba44bcd7f2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-02-16",
+      "created_at": "2026-08-16T12:56:48.337600+00:00"
+    },
+    {
+      "id": "605942dd-8e42-49d6-a1fc-af44f04e1eb3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 300.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2023-02-16",
+      "created_at": "2026-08-16T12:56:48.340122+00:00"
+    },
+    {
+      "id": "48a0e0b4-090a-4594-8377-c0be7485615a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-02-21",
+      "created_at": "2026-08-16T12:56:48.342154+00:00"
+    },
+    {
+      "id": "7f7d290e-189f-42a1-9eef-452a50bcbce8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4000.0,
+      "description": "MOHAMMEDI",
+      "category": "Other",
+      "date": "2023-02-22",
+      "created_at": "2026-08-16T12:56:48.344251+00:00"
+    },
+    {
+      "id": "85a70814-1109-4927-a67f-fab40eeb76c1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 8.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-02-23",
+      "created_at": "2026-08-16T12:56:48.346355+00:00"
+    },
+    {
+      "id": "fdf841a2-240a-4c57-983c-eabbb993b20d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 119.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-02-24",
+      "created_at": "2026-08-16T12:56:48.348488+00:00"
+    },
+    {
+      "id": "38c66339-77de-4608-9700-56ffa163fb33",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 33571.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-02-28",
+      "created_at": "2026-08-16T12:56:48.350627+00:00"
+    },
+    {
+      "id": "87ee23d9-96c3-4d62-a4be-5bd55148def9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 28386.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-02-28",
+      "created_at": "2026-08-16T12:56:48.352802+00:00"
+    },
+    {
+      "id": "69c2063e-0a8e-4c90-8add-75840ccef071",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "AKHEELAH",
+      "category": "Other",
+      "date": "2023-03-01",
+      "created_at": "2026-08-16T12:56:48.354918+00:00"
+    },
+    {
+      "id": "67d2f35a-cf8f-44c6-b0fe-ce08dd95c497",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "MOHAMMEDI",
+      "category": "Other",
+      "date": "2023-03-02",
+      "created_at": "2026-08-16T12:56:48.357119+00:00"
+    },
+    {
+      "id": "97c86946-f3b0-4157-910d-6299919bd91d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2023-03-02",
+      "created_at": "2026-08-16T12:56:48.359274+00:00"
+    },
+    {
+      "id": "f5150cbf-23af-4aad-a4d6-ce209689a040",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-03-02",
+      "created_at": "2026-08-16T12:56:48.361438+00:00"
+    },
+    {
+      "id": "37ef49eb-7d42-40d6-a674-e1ebafcce199",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-03-03",
+      "created_at": "2026-08-16T12:56:48.363780+00:00"
+    },
+    {
+      "id": "9a6ca38e-c8ce-4361-a281-c1fdbea2308d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 699.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-03-04",
+      "created_at": "2026-08-16T12:56:48.365855+00:00"
+    },
+    {
+      "id": "1c9f2e6e-b98d-4ffb-980e-5e9e25a1bd82",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 436.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-03-04",
+      "created_at": "2026-08-16T12:56:48.367936+00:00"
+    },
+    {
+      "id": "d824e1e9-96ba-44ba-9a5b-7318bf99a473",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-03-05",
+      "created_at": "2026-08-16T12:56:48.370118+00:00"
+    },
+    {
+      "id": "5b7e904a-df17-4f73-b956-be98e6a51940",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-03-07",
+      "created_at": "2026-08-16T12:56:48.372339+00:00"
+    },
+    {
+      "id": "db5441f8-19ce-4ff0-8ce3-03f4241f42e9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-03-09",
+      "created_at": "2026-08-16T12:56:48.374586+00:00"
+    },
+    {
+      "id": "3a4bad26-95f8-43bb-823d-a888bbc4b711",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 177.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-03-11",
+      "created_at": "2026-08-16T12:56:48.376820+00:00"
+    },
+    {
+      "id": "6d1c0f09-537b-4147-9854-19e36b8457a1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-03-13",
+      "created_at": "2026-08-16T12:56:48.379007+00:00"
+    },
+    {
+      "id": "3de57adc-8101-400d-a5f1-00b4d3e0d21c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 12.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-03-26",
+      "created_at": "2026-08-16T12:56:48.381195+00:00"
+    },
+    {
+      "id": "852af9db-4d16-4386-9414-12b0f4506ecc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-03-27",
+      "created_at": "2026-08-16T12:56:48.383389+00:00"
+    },
+    {
+      "id": "15579028-883f-498f-9817-0ae44009a169",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "MOHAMMED",
+      "category": "Other",
+      "date": "2023-03-30",
+      "created_at": "2026-08-16T12:56:48.385626+00:00"
+    },
+    {
+      "id": "039a0179-457d-4b26-85d2-c80250f1c0e0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 450.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-04-03",
+      "created_at": "2026-08-16T12:56:48.387892+00:00"
+    },
+    {
+      "id": "d5c900e7-48e0-491d-a6cb-bc0c1451860b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "ASGARALI",
+      "category": "Other",
+      "date": "2023-04-03",
+      "created_at": "2026-08-16T12:56:48.390165+00:00"
+    },
+    {
+      "id": "ad2f9984-2443-4cd4-8167-920230e0ecfa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-04-04",
+      "created_at": "2026-08-16T12:56:48.392259+00:00"
+    },
+    {
+      "id": "4d5d3c38-b1c2-481f-b39f-2013c5a12f55",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 59.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-04-05",
+      "created_at": "2026-08-16T12:56:48.394362+00:00"
+    },
+    {
+      "id": "6a8d4108-ee31-4c92-bc96-d6631e1f5ede",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-04-05",
+      "created_at": "2026-08-16T12:56:48.396475+00:00"
+    },
+    {
+      "id": "87b56000-2e3b-457c-b937-e282b3e653e2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-04-07",
+      "created_at": "2026-08-16T12:56:48.398697+00:00"
+    },
+    {
+      "id": "cdd9e820-9f60-421e-8468-4d9496205c57",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-04-11",
+      "created_at": "2026-08-16T12:56:48.401009+00:00"
+    },
+    {
+      "id": "7cfd1a5e-bc13-4d4e-b616-cbf0f5568a09",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-04-11",
+      "created_at": "2026-08-16T12:56:48.403186+00:00"
+    },
+    {
+      "id": "d5655f42-26b2-4a01-a70a-d2e58bd279bb",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 44136.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-04-13",
+      "created_at": "2026-08-16T12:56:48.405820+00:00"
+    },
+    {
+      "id": "f440f0de-966f-48ee-9c51-f999b64b6670",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 400.0,
+      "description": "KANSINGH",
+      "category": "Other",
+      "date": "2023-04-15",
+      "created_at": "2026-08-16T12:56:48.408063+00:00"
+    },
+    {
+      "id": "a5dd2a22-102e-4619-a149-d11a46a036d1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-04-15",
+      "created_at": "2026-08-16T12:56:48.410415+00:00"
+    },
+    {
+      "id": "a0f5b779-0907-46b1-8a07-be702808fb56",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7800.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2023-04-17",
+      "created_at": "2026-08-16T12:56:48.412700+00:00"
+    },
+    {
+      "id": "317f1513-9d15-48be-bc6f-2d08306adf5b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 25000.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-04-18",
+      "created_at": "2026-08-16T12:56:48.414986+00:00"
+    },
+    {
+      "id": "cb5e30c8-b4a3-4ad7-a576-25ccadf44525",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 532.0,
+      "description": "RANGOL|S",
+      "category": "Other",
+      "date": "2023-04-20",
+      "created_at": "2026-08-16T12:56:48.417334+00:00"
+    },
+    {
+      "id": "501fc433-641e-46fe-bba6-fc0055c65d0c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 225.0,
+      "description": "SUNILSHA",
+      "category": "Other",
+      "date": "2023-04-20",
+      "created_at": "2026-08-16T12:56:48.419708+00:00"
+    },
+    {
+      "id": "817830cd-fed9-47a6-ad0f-c91499501d88",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 120.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-04-24",
+      "created_at": "2026-08-16T12:56:48.422134+00:00"
+    },
+    {
+      "id": "e40acc38-9d68-4cf2-91e7-b1699779baf4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1129.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-04-27",
+      "created_at": "2026-08-16T12:56:48.424430+00:00"
+    },
+    {
+      "id": "710c6889-1987-4809-a013-95e03ba441c5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 45.0,
+      "description": "SHIVANAND",
+      "category": "Other",
+      "date": "2023-04-27",
+      "created_at": "2026-08-16T12:56:48.426618+00:00"
+    },
+    {
+      "id": "877bbda2-506c-499c-abf4-c18104f1942c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 666.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-04-28",
+      "created_at": "2026-08-16T12:56:48.428939+00:00"
+    },
+    {
+      "id": "9573f148-455b-40eb-8ada-61daa90ef1e4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 216.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-04-28",
+      "created_at": "2026-08-16T12:56:48.431338+00:00"
+    },
+    {
+      "id": "4f33f704-29d5-477c-99a5-a5695c7d3425",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-04-28",
+      "created_at": "2026-08-16T12:56:48.433753+00:00"
+    },
+    {
+      "id": "a5521b19-d339-4fb7-89c2-44a2cd1c3a70",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-04-28",
+      "created_at": "2026-08-16T12:56:48.436120+00:00"
+    },
+    {
+      "id": "e4641073-b425-4086-9318-d25712f7df3e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-04-29",
+      "created_at": "2026-08-16T12:56:48.438478+00:00"
+    },
+    {
+      "id": "91eacb39-bd36-4bd0-b429-37723f484fb5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 179.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-05-01",
+      "created_at": "2026-08-16T12:56:48.440971+00:00"
+    },
+    {
+      "id": "ff8faa30-ba1b-440a-b2b9-083f7a0d5896",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "SHRIGOPA",
+      "category": "Other",
+      "date": "2023-05-01",
+      "created_at": "2026-08-16T12:56:48.443324+00:00"
+    },
+    {
+      "id": "32e6d463-6242-4514-a917-666611492210",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 25000.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-05-02",
+      "created_at": "2026-08-16T12:56:48.445702+00:00"
+    },
+    {
+      "id": "caea0b64-69ba-47df-92cf-47cf94ae8714",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "MOHAMMEDI",
+      "category": "Other",
+      "date": "2023-05-02",
+      "created_at": "2026-08-16T12:56:48.448056+00:00"
+    },
+    {
+      "id": "c5c4a16b-a51d-4e03-ae83-53071d08362b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-05-05",
+      "created_at": "2026-08-16T12:56:48.450458+00:00"
+    },
+    {
+      "id": "e6c27eb0-aa39-43d0-a3b3-66d0d5e5b146",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 52449.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-05-06",
+      "created_at": "2026-08-16T12:56:48.452888+00:00"
+    },
+    {
+      "id": "7daa6be1-81a4-4421-a6af-9674e68b32d2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 880.0,
+      "description": "SANTOSHI",
+      "category": "Other",
+      "date": "2023-05-07",
+      "created_at": "2026-08-16T12:56:48.455329+00:00"
+    },
+    {
+      "id": "405320bc-62d7-4d9f-955d-d5c2009d93aa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1520.0,
+      "description": "SUNILKA",
+      "category": "Other",
+      "date": "2023-05-08",
+      "created_at": "2026-08-16T12:56:48.457745+00:00"
+    },
+    {
+      "id": "d24c0bcc-4e0c-4d3d-9761-4c1ade51a74a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-05-11",
+      "created_at": "2026-08-16T12:56:48.460055+00:00"
+    },
+    {
+      "id": "86356c37-9bcd-421e-9ed3-67e93e00f1a2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-05-11",
+      "created_at": "2026-08-16T12:56:48.462402+00:00"
+    },
+    {
+      "id": "41770f18-a70a-4164-8107-0f3455d68559",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-05-11",
+      "created_at": "2026-08-16T12:56:48.464833+00:00"
+    },
+    {
+      "id": "4ce6f25f-bd49-4561-af9b-d28728ad94ef",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-05-16",
+      "created_at": "2026-08-16T12:56:48.467313+00:00"
+    },
+    {
+      "id": "3c27adfa-d563-46bd-9aa7-de922cac222e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 666.0,
+      "description": "PHONEPE",
+      "category": "Other",
+      "date": "2023-05-18",
+      "created_at": "2026-08-16T12:56:48.469995+00:00"
+    },
+    {
+      "id": "8e5e47c4-1c6c-4508-b6d3-301d6eb89e3f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 600.0,
+      "description": "RAHILMAN",
+      "category": "Other",
+      "date": "2023-05-18",
+      "created_at": "2026-08-16T12:56:48.472540+00:00"
+    },
+    {
+      "id": "9ab982c9-5d48-455a-ac31-2ea28e7697c6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-05-20",
+      "created_at": "2026-08-16T12:56:48.475067+00:00"
+    },
+    {
+      "id": "dc41f1ec-c408-4479-a89e-fb297e09f430",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1700.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-05-21",
+      "created_at": "2026-08-16T12:56:48.477636+00:00"
+    },
+    {
+      "id": "904b61d2-71bb-4568-9003-762355883e40",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 4000.0,
+      "description": "MANENTER",
+      "category": "Other",
+      "date": "2023-05-23",
+      "created_at": "2026-08-16T12:56:48.480153+00:00"
+    },
+    {
+      "id": "1d37b469-82f9-49fb-95aa-89edde485a59",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-05-23",
+      "created_at": "2026-08-16T12:56:48.482636+00:00"
+    },
+    {
+      "id": "3a8dbb7f-7599-4b73-8dfb-ce15613a9fb8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 550.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-05-23",
+      "created_at": "2026-08-16T12:56:48.485097+00:00"
+    },
+    {
+      "id": "f818c8da-25cb-4f29-8c05-5a773627c0d8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2200.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-05-25",
+      "created_at": "2026-08-16T12:56:48.487569+00:00"
+    },
+    {
+      "id": "7785aeef-36f9-466e-aee4-401cc3046341",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 600.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-05-27",
+      "created_at": "2026-08-16T12:56:48.490123+00:00"
+    },
+    {
+      "id": "3147b4a7-5309-4022-a9dc-d6f929a87cb8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-05-28",
+      "created_at": "2026-08-16T12:56:48.492683+00:00"
+    },
+    {
+      "id": "799d44bf-0c85-4e35-aa2f-4cd7f9890610",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 420.0,
+      "description": "HESCOMBI",
+      "category": "Bills & Utilities",
+      "date": "2023-05-30",
+      "created_at": "2026-08-16T12:56:48.495204+00:00"
+    },
+    {
+      "id": "e0728ed8-a441-4174-bb68-34539c87f648",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 49949.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-06-01",
+      "created_at": "2026-08-16T12:56:48.497713+00:00"
+    },
+    {
+      "id": "c0d170a2-114b-4471-ab00-0590d1d61ef9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-06-01",
+      "created_at": "2026-08-16T12:56:48.500201+00:00"
+    },
+    {
+      "id": "8beb3450-00c4-4116-81cb-df796c64685c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-06-01",
+      "created_at": "2026-08-16T12:56:48.502704+00:00"
+    },
+    {
+      "id": "8148b22f-d9e4-480d-ab24-2ae871b6c231",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-06-02",
+      "created_at": "2026-08-16T12:56:48.505264+00:00"
+    },
+    {
+      "id": "26c33cc2-a912-4de0-9fff-8e2b55e58bd2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-06-02",
+      "created_at": "2026-08-16T12:56:48.507841+00:00"
+    },
+    {
+      "id": "429a95d7-2f47-4620-97c8-079fbe9ad9af",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-06-02",
+      "created_at": "2026-08-16T12:56:48.510356+00:00"
+    },
+    {
+      "id": "6e4af9f5-77a8-4266-9198-2b9c46a9e304",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3020.0,
+      "description": "VINAYAKV",
+      "category": "Other",
+      "date": "2023-06-05",
+      "created_at": "2026-08-16T12:56:48.512894+00:00"
+    },
+    {
+      "id": "ba3155c1-d34a-4d66-969a-91879d25b662",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-06-05",
+      "created_at": "2026-08-16T12:56:48.515703+00:00"
+    },
+    {
+      "id": "061e9595-4eae-4f9e-ae85-6b4309ae5530",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-06-05",
+      "created_at": "2026-08-16T12:56:48.518190+00:00"
+    },
+    {
+      "id": "a11208ef-3dae-43f5-8a58-d6fb12487df0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 6977.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-06-14",
+      "created_at": "2026-08-16T12:56:48.520674+00:00"
+    },
+    {
+      "id": "e2c00a51-fe8c-4d30-91bb-2796faed09ab",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2023-06-16",
+      "created_at": "2026-08-16T12:56:48.523299+00:00"
+    },
+    {
+      "id": "b5c731fa-55ba-4564-aa00-030f02c40f94",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "KOTINATOT",
+      "category": "Other",
+      "date": "2023-06-19",
+      "created_at": "2026-08-16T12:56:48.525718+00:00"
+    },
+    {
+      "id": "1aa19a7c-6507-4af5-9998-1a39d0dd4875",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-06-20",
+      "created_at": "2026-08-16T12:56:48.528100+00:00"
+    },
+    {
+      "id": "0dadb6f9-e303-461f-af89-a7e8ec769951",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1450.0,
+      "description": "IBRAHIMK",
+      "category": "Other",
+      "date": "2023-06-21",
+      "created_at": "2026-08-16T12:56:48.530585+00:00"
+    },
+    {
+      "id": "673d77d4-a5a1-4239-af92-46ed13cad469",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 440.0,
+      "description": "IBRAHIMK",
+      "category": "Other",
+      "date": "2023-06-21",
+      "created_at": "2026-08-16T12:56:48.533212+00:00"
+    },
+    {
+      "id": "bf9dfd8c-8827-45f4-b93a-817cea3e5d3a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-06-22",
+      "created_at": "2026-08-16T12:56:48.536530+00:00"
+    },
+    {
+      "id": "a4a01d2f-9048-4d60-b551-a1396ea42c77",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 12.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-06-24",
+      "created_at": "2026-08-16T12:56:48.539075+00:00"
+    },
+    {
+      "id": "3f8cd43f-76a8-46ca-aeae-86a947c3b693",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 750.0,
+      "description": "KANSINGH",
+      "category": "Other",
+      "date": "2023-06-25",
+      "created_at": "2026-08-16T12:56:48.541608+00:00"
+    },
+    {
+      "id": "3f9cf891-71ff-441e-903a-99aa81b0f7e7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 335.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-06-25",
+      "created_at": "2026-08-16T12:56:48.544038+00:00"
+    },
+    {
+      "id": "a447a1fb-e263-41c2-93e9-6a9f8c9fa16e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-06-27",
+      "created_at": "2026-08-16T12:56:48.546656+00:00"
+    },
+    {
+      "id": "5e923745-6299-418f-9934-9b14d7356e04",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 18000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-06-29",
+      "created_at": "2026-08-16T12:56:48.549284+00:00"
+    },
+    {
+      "id": "f88d91ce-cb33-46cf-8f76-c304b2a0d884",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7000.0,
+      "description": "KHALILABA",
+      "category": "Other",
+      "date": "2023-06-29",
+      "created_at": "2026-08-16T12:56:48.551968+00:00"
+    },
+    {
+      "id": "18c28e8b-a6c3-4191-9086-8e942c0c645d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 340.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-07-02",
+      "created_at": "2026-08-16T12:56:48.554595+00:00"
+    },
+    {
+      "id": "8a4f30ab-0040-407c-a839-fb1851f99b0a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-07-02",
+      "created_at": "2026-08-16T12:56:48.557269+00:00"
+    },
+    {
+      "id": "aa9ff4ac-bcdf-4ba6-a705-bdc43a6b6fd8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-07-02",
+      "created_at": "2026-08-16T12:56:48.559920+00:00"
+    },
+    {
+      "id": "2777997c-3b28-4338-8b17-2326ffc20bb6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 20.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-07-02",
+      "created_at": "2026-08-16T12:56:48.562774+00:00"
+    },
+    {
+      "id": "6f28378c-5306-473b-8236-2ca03a384d1b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3020.0,
+      "description": "SUNILKA",
+      "category": "Other",
+      "date": "2023-07-03",
+      "created_at": "2026-08-16T12:56:48.565479+00:00"
+    },
+    {
+      "id": "e28d5c3e-b634-4546-829d-502b0a6d4531",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 6000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-07-03",
+      "created_at": "2026-08-16T12:56:48.568213+00:00"
+    },
+    {
+      "id": "94ac0e5b-2247-40b3-88d8-4f057e6de1ed",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 51705.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-07-04",
+      "created_at": "2026-08-16T12:56:48.570697+00:00"
+    },
+    {
+      "id": "3bb80fcf-27c7-4844-bb9e-0700369343d3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 11500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-07-04",
+      "created_at": "2026-08-16T12:56:48.573390+00:00"
+    },
+    {
+      "id": "b0aa4ea6-2c4f-4ab0-91fc-456e6d8fc27f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-07-05",
+      "created_at": "2026-08-16T12:56:48.575989+00:00"
+    },
+    {
+      "id": "009258a2-fc6d-48d8-9b42-d42c4d659398",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 339.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-07-05",
+      "created_at": "2026-08-16T12:56:48.578867+00:00"
+    },
+    {
+      "id": "6ee47de5-1d54-4209-bd9b-2e52933e1e0b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-07-06",
+      "created_at": "2026-08-16T12:56:48.581655+00:00"
+    },
+    {
+      "id": "623d4ee0-30c9-4bf4-9e9e-d21e1a8927de",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-07-06",
+      "created_at": "2026-08-16T12:56:48.584551+00:00"
+    },
+    {
+      "id": "84fadec4-c66f-4ab3-9471-3df2d6800229",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7000.0,
+      "description": "ASGARALI",
+      "category": "Other",
+      "date": "2023-07-08",
+      "created_at": "2026-08-16T12:56:48.587678+00:00"
+    },
+    {
+      "id": "e0af6693-c3d5-47c2-bc3b-5ba632dd283c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-07-08",
+      "created_at": "2026-08-16T12:56:48.591756+00:00"
+    },
+    {
+      "id": "2b0a5400-c214-4a9b-b94a-f130ad0cc7ec",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-07-10",
+      "created_at": "2026-08-16T12:56:48.597969+00:00"
+    },
+    {
+      "id": "70b43c14-da45-4d39-b865-f4d10428e5e0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-07-10",
+      "created_at": "2026-08-16T12:56:48.600553+00:00"
+    },
+    {
+      "id": "7c2d7629-2167-499d-a832-c1c76237971e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "BUDESAHEB",
+      "category": "Other",
+      "date": "2023-07-10",
+      "created_at": "2026-08-16T12:56:48.603378+00:00"
+    },
+    {
+      "id": "1c40b565-053f-42a5-8750-97041cf98761",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 990.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-07-11",
+      "created_at": "2026-08-16T12:56:48.608282+00:00"
+    },
+    {
+      "id": "cd9f3277-34c3-4062-b345-e82b49489857",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 16847.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-07-11",
+      "created_at": "2026-08-16T12:56:48.611064+00:00"
+    },
+    {
+      "id": "555963cc-3aa6-4dc4-9ac7-df7972a00d3d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 964.98,
+      "description": "ECOMEXPRE",
+      "category": "Other",
+      "date": "2023-07-12",
+      "created_at": "2026-08-16T12:56:48.613877+00:00"
+    },
+    {
+      "id": "5f96f7ea-fb46-4a3c-aff6-ce370a88f96f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9780.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-07-12",
+      "created_at": "2026-08-16T12:56:48.616640+00:00"
+    },
+    {
+      "id": "ed70772c-5f87-4451-805d-d812c4f73d59",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26847.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-07-13",
+      "created_at": "2026-08-16T12:56:48.619795+00:00"
+    },
+    {
+      "id": "0062e1cd-4c1e-4a15-8ad7-390905adba9c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2119.0,
+      "description": "HESCOMBI",
+      "category": "Bills & Utilities",
+      "date": "2023-07-16",
+      "created_at": "2026-08-16T12:56:48.622526+00:00"
+    },
+    {
+      "id": "2ff160d4-6591-4236-b395-25b1155ce5a6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 260.0,
+      "description": "IBRAHIMK",
+      "category": "Other",
+      "date": "2023-07-17",
+      "created_at": "2026-08-16T12:56:48.625452+00:00"
+    },
+    {
+      "id": "15631a76-79eb-492c-8375-a07d904e9f43",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-07-19",
+      "created_at": "2026-08-16T12:56:48.628109+00:00"
+    },
+    {
+      "id": "0e6325f2-a1de-44b0-b12c-3fd91a8fcb34",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 220.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-07-20",
+      "created_at": "2026-08-16T12:56:48.630976+00:00"
+    },
+    {
+      "id": "83542c8f-5650-4095-945a-bd9f5633b048",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2023-07-20",
+      "created_at": "2026-08-16T12:56:48.633789+00:00"
+    },
+    {
+      "id": "1aed6303-c1f0-405c-a5c3-75b4c1a471c6",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 339.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-07-21",
+      "created_at": "2026-08-16T12:56:48.636650+00:00"
+    },
+    {
+      "id": "efabd6f3-1fb5-4166-964a-ba7055acf8e1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "AKHEELAH",
+      "category": "Other",
+      "date": "2023-07-24",
+      "created_at": "2026-08-16T12:56:48.640681+00:00"
+    },
+    {
+      "id": "92dc5bb7-929e-436b-b804-63a8e8308943",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1300.0,
+      "description": "BHAJARANG",
+      "category": "Other",
+      "date": "2023-07-25",
+      "created_at": "2026-08-16T12:56:48.643362+00:00"
+    },
+    {
+      "id": "b0882dac-bf00-4cb8-855d-b54f9d0cfcea",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-07-25",
+      "created_at": "2026-08-16T12:56:48.646182+00:00"
+    },
+    {
+      "id": "f31725ff-6384-45cf-b441-670c8fd101a5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "MAHAMMADG",
+      "category": "Other",
+      "date": "2023-07-25",
+      "created_at": "2026-08-16T12:56:48.649033+00:00"
+    },
+    {
+      "id": "247d6e82-bd1a-4211-8900-c3186a7b7435",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 20.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-07-28",
+      "created_at": "2026-08-16T12:56:48.651960+00:00"
+    },
+    {
+      "id": "bae482f1-6a90-48d3-b283-409f0c951805",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-07-28",
+      "created_at": "2026-08-16T12:56:48.654864+00:00"
+    },
+    {
+      "id": "d8e76a32-d7ff-4e6a-b8b2-71d3369474bc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3020.0,
+      "description": "SUNILKA",
+      "category": "Other",
+      "date": "2023-07-31",
+      "created_at": "2026-08-16T12:56:48.657802+00:00"
+    },
+    {
+      "id": "3423cebc-737e-4e89-be35-70954d0b8bfd",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 324.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-08-01",
+      "created_at": "2026-08-16T12:56:48.660730+00:00"
+    },
+    {
+      "id": "26af8ad5-1abb-42d5-99ab-4deaea5f1052",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-08-02",
+      "created_at": "2026-08-16T12:56:48.663607+00:00"
+    },
+    {
+      "id": "6da86f44-bea1-4e89-89da-486a80b4906d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-08-03",
+      "created_at": "2026-08-16T12:56:48.666479+00:00"
+    },
+    {
+      "id": "4b325a03-f1a0-4178-92ee-0dff13f9e562",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 62.0,
+      "description": "JIOINAPP",
+      "category": "Other",
+      "date": "2023-08-03",
+      "created_at": "2026-08-16T12:56:48.669347+00:00"
+    },
+    {
+      "id": "c0c9f794-5559-4eb0-949a-b51f7ec25e4d",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-08-03",
+      "created_at": "2026-08-16T12:56:48.672225+00:00"
+    },
+    {
+      "id": "c89e53a7-ae4c-4c72-8a85-58474b001d92",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 223.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-08-04",
+      "created_at": "2026-08-16T12:56:48.677888+00:00"
+    },
+    {
+      "id": "f97797df-fd9b-4c76-a6a8-8619c110f9fe",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 722.0,
+      "description": "JIOINAPP",
+      "category": "Other",
+      "date": "2023-08-04",
+      "created_at": "2026-08-16T12:56:48.680681+00:00"
+    },
+    {
+      "id": "edf142d1-b5b8-435d-b2a9-d6987c92ee5a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3000.0,
+      "description": "KOTINATOT",
+      "category": "Other",
+      "date": "2023-08-09",
+      "created_at": "2026-08-16T12:56:48.683583+00:00"
+    },
+    {
+      "id": "d4970cdf-180b-4a79-915f-0e32301fc310",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-08-09",
+      "created_at": "2026-08-16T12:56:48.686470+00:00"
+    },
+    {
+      "id": "316d9841-556f-46ea-b6d7-aef68f6abab7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 669.0,
+      "description": "JIOINAPP",
+      "category": "Other",
+      "date": "2023-08-10",
+      "created_at": "2026-08-16T12:56:48.689458+00:00"
+    },
+    {
+      "id": "f112d23d-a054-4ef1-ae1f-2aced855cd56",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "KOTINATOT",
+      "category": "Other",
+      "date": "2023-08-12",
+      "created_at": "2026-08-16T12:56:48.692618+00:00"
+    },
+    {
+      "id": "d2ff5853-f656-4755-bd52-e7384e1b92ae",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2200.0,
+      "description": "SANJAYLA",
+      "category": "Other",
+      "date": "2023-08-12",
+      "created_at": "2026-08-16T12:56:48.695365+00:00"
+    },
+    {
+      "id": "09c74814-3cfe-43ad-b23a-8e08203cd03b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "BANKACCO",
+      "category": "Other",
+      "date": "2023-08-13",
+      "created_at": "2026-08-16T12:56:48.698131+00:00"
+    },
+    {
+      "id": "a630641a-0c16-4878-925d-14415834dcde",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 51905.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-08-16",
+      "created_at": "2026-08-16T12:56:48.701094+00:00"
+    },
+    {
+      "id": "d28c36de-15a5-49ac-a75f-998116c0f33a",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-08-17",
+      "created_at": "2026-08-16T12:56:48.704066+00:00"
+    },
+    {
+      "id": "710109aa-a0e0-4d4d-b435-ea5d5c292ec7",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 300.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-08-17",
+      "created_at": "2026-08-16T12:56:48.706992+00:00"
+    },
+    {
+      "id": "710f374e-91c5-4ed9-8f44-a8f1be4af845",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 12500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-08-18",
+      "created_at": "2026-08-16T12:56:48.712069+00:00"
+    },
+    {
+      "id": "7b33e362-f374-4c27-ab7f-7fac001da769",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 450.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-08-27",
+      "created_at": "2026-08-16T12:56:48.715246+00:00"
+    },
+    {
+      "id": "9d0d0380-3f7e-4c77-895f-3489362c2733",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3020.0,
+      "description": "SUNILKA",
+      "category": "Other",
+      "date": "2023-08-28",
+      "created_at": "2026-08-16T12:56:48.718186+00:00"
+    },
+    {
+      "id": "983cc0d5-c811-4805-8c22-ec522ea3f236",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 2000.0,
+      "description": "MANIYARA",
+      "category": "Other",
+      "date": "2023-08-28",
+      "created_at": "2026-08-16T12:56:48.721334+00:00"
+    },
+    {
+      "id": "b174c30f-07e2-4b07-80df-bd075ca6d2b3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1107.0,
+      "description": "AMAZONPA",
+      "category": "Shopping",
+      "date": "2023-08-28",
+      "created_at": "2026-08-16T12:56:48.724372+00:00"
+    },
+    {
+      "id": "180a9fde-f38a-4727-a1b6-156fa86d6782",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-08-28",
+      "created_at": "2026-08-16T12:56:48.727263+00:00"
+    },
+    {
+      "id": "27a247ad-d946-4be4-876a-8f4fca426953",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 410.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-08-29",
+      "created_at": "2026-08-16T12:56:48.730631+00:00"
+    },
+    {
+      "id": "a84d0715-cefa-4cbc-b020-5264efd46023",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 934.16,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-08-30",
+      "created_at": "2026-08-16T12:56:48.733586+00:00"
+    },
+    {
+      "id": "930edb31-2ed6-4153-b016-a9aff432892e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 12500.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-09-02",
+      "created_at": "2026-08-16T12:56:48.736804+00:00"
+    },
+    {
+      "id": "149051f5-a6cc-4755-afab-11ea162db1dd",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 51905.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-09-02",
+      "created_at": "2026-08-16T12:56:48.739949+00:00"
+    },
+    {
+      "id": "3669d386-6f86-47cf-bdf1-05365f4f4a21",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-09-02",
+      "created_at": "2026-08-16T12:56:48.742786+00:00"
+    },
+    {
+      "id": "d1caffd8-b335-4cad-a89a-bc1a0722bd95",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-09-03",
+      "created_at": "2026-08-16T12:56:48.745673+00:00"
+    },
+    {
+      "id": "a40f5a3e-8cf6-45b5-b199-65ea3b53e104",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1530.0,
+      "description": "SHRIRAGH",
+      "category": "Other",
+      "date": "2023-09-03",
+      "created_at": "2026-08-16T12:56:48.748758+00:00"
+    },
+    {
+      "id": "e60592aa-749d-4e36-b499-6d6c39405e26",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-09-03",
+      "created_at": "2026-08-16T12:56:48.751856+00:00"
+    },
+    {
+      "id": "11043f4e-84fb-4800-9ffe-76bd85f6dfb3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 200.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-09-04",
+      "created_at": "2026-08-16T12:56:48.754884+00:00"
+    },
+    {
+      "id": "478c6262-6623-4433-bbb4-c9ad109993ad",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-09-04",
+      "created_at": "2026-08-16T12:56:48.757934+00:00"
+    },
+    {
+      "id": "c3d16f83-0014-4a50-9509-1ba56833113e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 85.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-09-04",
+      "created_at": "2026-08-16T12:56:48.761002+00:00"
+    },
+    {
+      "id": "13b2990f-fe87-43b1-ba09-8b746867c8e5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-09-05",
+      "created_at": "2026-08-16T12:56:48.764093+00:00"
+    },
+    {
+      "id": "dc09739a-7e4d-4e9c-8f56-4b04a5c85057",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 19.0,
+      "description": "JIOINAPP",
+      "category": "Other",
+      "date": "2023-09-05",
+      "created_at": "2026-08-16T12:56:48.767159+00:00"
+    },
+    {
+      "id": "299717f9-26d1-47af-8d7e-6e6ea8fbe752",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "NAFEESAB",
+      "category": "Other",
+      "date": "2023-09-06",
+      "created_at": "2026-08-16T12:56:48.770244+00:00"
+    },
+    {
+      "id": "1f02db93-1a11-4fb0-9145-524915b79c7e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1700.0,
+      "description": "KOTINATOT",
+      "category": "Other",
+      "date": "2023-09-07",
+      "created_at": "2026-08-16T12:56:48.773448+00:00"
+    },
+    {
+      "id": "ba3a50c2-063f-40a6-ae2f-e406e2aec50f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 580.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-09-08",
+      "created_at": "2026-08-16T12:56:48.776549+00:00"
+    },
+    {
+      "id": "23fced3b-41f8-4782-9b4b-0c5e3d7e2e24",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3050.0,
+      "description": "MANAPPURA",
+      "category": "Other",
+      "date": "2023-09-08",
+      "created_at": "2026-08-16T12:56:48.779677+00:00"
+    },
+    {
+      "id": "280419a9-f4c1-40b2-8d12-be67e63a2313",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 5000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-09-08",
+      "created_at": "2026-08-16T12:56:48.782776+00:00"
+    },
+    {
+      "id": "b8fe5726-f85d-402c-ae78-816fd11ae31f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 62.0,
+      "description": "JIOINAPP",
+      "category": "Other",
+      "date": "2023-09-08",
+      "created_at": "2026-08-16T12:56:48.785895+00:00"
+    },
+    {
+      "id": "26fd6b65-5e3d-4f19-b63c-6405031d0ca3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-09-10",
+      "created_at": "2026-08-16T12:56:48.789199+00:00"
+    },
+    {
+      "id": "baed5d50-0cfa-4689-a188-455053a9c265",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 120.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-09-12",
+      "created_at": "2026-08-16T12:56:48.792167+00:00"
+    },
+    {
+      "id": "e49f57ff-5255-4d97-a954-e0f8aff6a7f4",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 84.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-09-12",
+      "created_at": "2026-08-16T12:56:48.796013+00:00"
+    },
+    {
+      "id": "f9438010-c1f8-4cc4-9e52-ec31aa5dc6fa",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 540.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-09-13",
+      "created_at": "2026-08-16T12:56:48.799855+00:00"
+    },
+    {
+      "id": "3eab0796-b444-4463-be07-93a4d7a4ddbe",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1530.0,
+      "description": "SHRIRAGH",
+      "category": "Other",
+      "date": "2023-09-13",
+      "created_at": "2026-08-16T12:56:48.803048+00:00"
+    },
+    {
+      "id": "0a9228fa-9381-4426-a33b-ee7f9e7bb06b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 9000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-09-13",
+      "created_at": "2026-08-16T12:56:48.806240+00:00"
+    },
+    {
+      "id": "37e61424-87d2-439b-9ee7-f0fc686b41d9",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 37230.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-09-14",
+      "created_at": "2026-08-16T12:56:48.809210+00:00"
+    },
+    {
+      "id": "46889a6d-3f55-44fa-9a09-cc3fc67859df",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 824.0,
+      "description": "HESCOMBI",
+      "category": "Bills & Utilities",
+      "date": "2023-09-16",
+      "created_at": "2026-08-16T12:56:48.812356+00:00"
+    },
+    {
+      "id": "dfd4058e-0733-4260-971d-95d6de1df280",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 888.0,
+      "description": "FLIPKART",
+      "category": "Shopping",
+      "date": "2023-09-17",
+      "created_at": "2026-08-16T12:56:48.815543+00:00"
+    },
+    {
+      "id": "ca56862e-5c29-49e4-9e43-2acbc777f81f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 793.0,
+      "description": "MEESHO",
+      "category": "Shopping",
+      "date": "2023-09-17",
+      "created_at": "2026-08-16T12:56:48.818728+00:00"
+    },
+    {
+      "id": "11df0755-1636-4c14-a9ce-a0063721b34b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1700.0,
+      "description": "SHRIRAGH",
+      "category": "Other",
+      "date": "2023-09-20",
+      "created_at": "2026-08-16T12:56:48.821954+00:00"
+    },
+    {
+      "id": "6c52ce1a-2bae-4a12-b137-d7722bc8e02c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 422.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-09-21",
+      "created_at": "2026-08-16T12:56:48.825240+00:00"
+    },
+    {
+      "id": "9d73744d-2d1b-4bbf-92ec-929ec44b1eb8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-09-21",
+      "created_at": "2026-08-16T12:56:48.828449+00:00"
+    },
+    {
+      "id": "069b106f-928d-4104-9bdb-25b6bb0fed23",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-09-22",
+      "created_at": "2026-08-16T12:56:48.831656+00:00"
+    },
+    {
+      "id": "b6bb4178-63b1-4f43-b5ed-cabcdcfab10c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 7.09,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-09-23",
+      "created_at": "2026-08-16T12:56:48.834873+00:00"
+    },
+    {
+      "id": "0d25a14f-6be4-470c-95f8-d09a740b58f1",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 17.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-09-23",
+      "created_at": "2026-08-16T12:56:48.838553+00:00"
+    },
+    {
+      "id": "e5fe8d04-17b8-44c8-ac37-ffda1c4c319b",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3020.0,
+      "description": "SUNILKA",
+      "category": "Other",
+      "date": "2023-09-25",
+      "created_at": "2026-08-16T12:56:48.842410+00:00"
+    },
+    {
+      "id": "bd6ed033-1762-458b-98ad-066d048dc7cf",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 500.0,
+      "description": "MAHAMMADH",
+      "category": "Other",
+      "date": "2023-09-25",
+      "created_at": "2026-08-16T12:56:48.845649+00:00"
+    },
+    {
+      "id": "c95741af-41b9-48eb-a719-b60263aa2111",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 740.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-09-25",
+      "created_at": "2026-08-16T12:56:48.848904+00:00"
+    },
+    {
+      "id": "043667a9-2d0c-437f-bdd9-824d1caed5c0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "ABUTALAH",
+      "category": "Other",
+      "date": "2023-09-25",
+      "created_at": "2026-08-16T12:56:48.852106+00:00"
+    },
+    {
+      "id": "dd3cdd77-8c09-425b-a2e7-fca5e3a5f016",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 669.0,
+      "description": "JIOINAPP",
+      "category": "Other",
+      "date": "2023-09-25",
+      "created_at": "2026-08-16T12:56:48.855307+00:00"
+    },
+    {
+      "id": "7e728457-16b7-4963-8978-939ccff62acc",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 10000.0,
+      "description": "Db",
+      "category": "Other",
+      "date": "2023-09-27",
+      "created_at": "2026-08-16T12:56:48.859631+00:00"
+    },
+    {
+      "id": "93f4d537-4733-48cc-80eb-c16b76dbded8",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 3600.0,
+      "description": "INDIANIN",
+      "category": "Other",
+      "date": "2023-10-01",
+      "created_at": "2026-08-16T12:56:48.862713+00:00"
+    },
+    {
+      "id": "02693d05-11aa-4e7c-8ecb-c3e81630fcd5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 530.0,
+      "description": "ASHOKHUC",
+      "category": "Other",
+      "date": "2023-10-03",
+      "created_at": "2026-08-16T12:56:48.865861+00:00"
+    },
+    {
+      "id": "d75a5a46-41f1-4883-ab26-b920f2ae0297",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 1000.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-10-03",
+      "created_at": "2026-08-16T12:56:48.869135+00:00"
+    },
+    {
+      "id": "3c1a0048-5137-4df1-b06c-c458f8fe642c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-10-04",
+      "created_at": "2026-08-16T12:56:48.872716+00:00"
+    },
+    {
+      "id": "26ed3ddb-a7de-4982-8709-1fb4425b5108",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 220.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-10-04",
+      "created_at": "2026-08-16T12:56:48.875807+00:00"
+    },
+    {
+      "id": "e0faa833-6e1d-4b8e-bb3e-3b66047a3237",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 286.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-10-04",
+      "created_at": "2026-08-16T12:56:48.878995+00:00"
+    },
+    {
+      "id": "179b23d1-a4b2-4cfd-af12-adf940024b22",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 51905.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-10-05",
+      "created_at": "2026-08-16T12:56:48.882276+00:00"
+    },
+    {
+      "id": "9c5a6c56-93f2-4b3e-b5ee-79df63e9ef3c",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 48.0,
+      "description": "AYUBRAJE",
+      "category": "Other",
+      "date": "2023-10-05",
+      "created_at": "2026-08-16T12:56:48.885567+00:00"
+    },
+    {
+      "id": "b0b2a8ca-db85-48f6-b225-fa2a224006af",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 41050.0,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-10-06",
+      "created_at": "2026-08-16T12:56:48.888983+00:00"
+    },
+    {
+      "id": "2d4a85b5-b751-4006-b2bb-f696a8e1ea44",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 107.8,
+      "description": "Cr",
+      "category": "Other",
+      "date": "2023-10-06",
+      "created_at": "2026-08-16T12:56:48.893066+00:00"
+    },
+    {
+      "id": "a2408923-cbae-4e82-9670-8f4e75711986",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 23586.0,
+      "description": "DADAKHALA",
+      "category": "Other",
+      "date": "2023-10-06",
+      "created_at": "2026-08-16T12:56:48.896375+00:00"
+    },
+    {
+      "id": "3b52bcb9-53b5-40e3-a926-090b327272c0",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 26286.0,
+      "description": "HDFCBANK",
+      "category": "Other",
+      "date": "2023-10-06",
+      "created_at": "2026-08-16T12:56:48.899708+00:00"
+    },
+    {
+      "id": "4e634243-6148-42d0-942e-12d75741e2a5",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 100.0,
+      "description": "LAGADEKSA",
+      "category": "Other",
+      "date": "2023-10-07",
+      "created_at": "2026-08-16T12:56:48.903244+00:00"
+    },
+    {
+      "id": "002e1fad-b231-4e62-ac9b-4ddadda2f944",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 21.0,
+      "description": "food",
+      "category": "Food",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T13:03:15.460601+00:00"
+    },
+    {
+      "id": "540b19e7-b356-4bdf-b130-a25f3ca34fd2",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "amount": 20.67,
+      "description": "uber",
+      "category": "Transport",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T13:03:30.961734+00:00"
+    },
+    {
+      "id": "8fc794d5-431e-43de-8b73-f6988ad971bd",
+      "user_id": "2a0394ad-4530-438b-be97-6b55639b7253",
+      "amount": 3.0,
+      "description": "burger",
+      "category": "Food",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T13:10:57.597594+00:00"
+    },
+    {
+      "id": "b296de5c-32be-4727-9b35-c6343e280ba9",
+      "user_id": "2a0394ad-4530-438b-be97-6b55639b7253",
+      "amount": 3.0,
+      "description": "coffee",
+      "category": "Food",
+      "date": "2026-08-16",
+      "created_at": "2026-08-16T13:11:04.604512+00:00"
+    }
+  ],
+  "users": [
+    {
+      "id": "61d31099-01cd-4287-8eba-1563a8bf5c11",
+      "username": "testuser",
+      "password_hash": "pbkdf2:sha256:1000000$fdsWmfoeNr2Uvbjr$e6bcc8b8c142e2643e317559bf3e65b30fe65801858ee06b0ad5d625b79332de",
+      "created_at": "2026-08-16T12:50:32.227962+00:00"
+    },
+    {
+      "id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "username": "karan1234",
+      "password_hash": "pbkdf2:sha256:1000000$C0Bq5ZDe5OCMc08V$901037af6d6bedcebe926b411dad5e1e5c1742f8436f7848a85590e292d8df88",
+      "created_at": "2026-08-16T12:51:52.605944+00:00"
+    },
+    {
+      "id": "2a0394ad-4530-438b-be97-6b55639b7253",
+      "username": "karan3124",
+      "password_hash": "pbkdf2:sha256:1000000$5hqPpcmDOguszjrp$6c7f261dedd1c857fe2fdb47199e16d2d48af08bd6114ee589fb6f3c882da052",
+      "created_at": "2026-08-16T13:10:28.763202+00:00"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "e7378c6e-4f90-437d-b26e-4771bc4e81a3",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Food",
+      "limit": 400.0
+    },
+    {
+      "id": "58081202-fcec-4499-95ac-db70b2fb2d1e",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Transport",
+      "limit": 20.0
+    },
+    {
+      "id": "d2e841db-666c-4771-a31e-1f3818834213",
+      "user_id": "2a0394ad-4530-438b-be97-6b55639b7253",
+      "category": "Food",
+      "limit": 3.0
+    },
+    {
+      "id": "8315c7c3-2842-4e8b-a1e7-f4025350dff5",
+      "user_id": "2a0394ad-4530-438b-be97-6b55639b7253",
+      "category": "Transport",
+      "limit": 4.0
+    },
+    {
+      "id": "0dfaee05-4d05-43c1-91cf-06660d5e6183",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Other",
+      "limit": 500000.0
+    },
+    {
+      "id": "e31d7011-b4af-430d-b714-35e239b5b88f",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Rent",
+      "limit": 405050.0
+    },
+    {
+      "id": "46465667-d712-4f92-847c-7788c27bf158",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Groceries",
+      "limit": 4000.0
+    },
+    {
+      "id": "27f7df1b-f42a-4b93-99a0-f9fff2dc1c32",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Shopping",
+      "limit": 400.0
+    },
+    {
+      "id": "87321a3c-8bfb-4462-82e9-c8f8aaf22eac",
+      "user_id": "e04e8cf1-daa0-47f5-b046-d564a4debdfa",
+      "category": "Bills & Utilities",
+      "limit": 3400.0
+    }
+  ]
+}

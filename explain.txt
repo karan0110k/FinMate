@@ -1,0 +1,225 @@
+================================================================================
+               FINMATE - FULL TECHNICAL ARCHITECTURE & FILE GUIDE
+================================================================================
+
+1. OVERVIEW & SYSTEM ARCHITECTURE
+--------------------------------------------------------------------------------
+FinMate is an AI-powered personal finance management web application. It uses a 
+decoupled 2-process architecture:
+
+[Browser React Frontend] <--- HTTP / JSON / JWT ---> [Flask Python Backend API]
+  (Port 5173 / Vite)                                   (Port 5001 / Flask)
+                                                                |
+                                             +------------------+------------------+
+                                             |                                     |
+                                     (Local Reads/Writes)                (External AI Calls)
+                                             v                                     v
+                                   [backend/data/data.json]             [Groq API (LLM)]
+                                     (Users, Expenses, Budgets)       (llama-3.3-70b-versatile)
+                                                                           |
+                                                                (Local Embeddings)
+                                                                           v
+                                                               [sentence-transformers]
+                                                                (all-MiniLM-L6-v2)
+
+- Database: No traditional SQL/NoSQL database is used. All state is persisted in 
+  backend/data/data.json using atomic file reads/writes.
+- Auth: Stateless JSON Web Tokens (JWT) signed with a server-side secret.
+- AI & LLM: Groq API for rapid inference + sentence-transformers for local RAG embeddings.
+
+
+================================================================================
+2. FILE-BY-FILE BREAKDOWN
+================================================================================
+
+--------------------------------------------------------------------------------
+BACKEND (backend/)
+--------------------------------------------------------------------------------
+- backend/app.py
+  * The main Flask application entry point.
+  * Registers CORS middleware and defines all HTTP endpoints (/api/auth/signup, 
+    /api/auth/login, /api/expenses, /api/upload, /api/summary, /api/budgets, 
+    /api/insights, /api/chat, /api/health).
+  * Runs server on port 5001.
+
+- backend/config.py
+  * Loads environment variables from backend/.env using python-dotenv.
+  * Exports application constants: GROQ_API_KEY, GROQ_MODEL, EMBEDDING_MODEL, 
+    JWT_SECRET, JWT_EXPIRY_HOURS, and default spending CATEGORIES.
+
+- backend/data_store.py
+  * The custom local ORM / data storage manager.
+  * Handles reading and writing to backend/data/data.json.
+  * Implements safe atomic writes (writes to a temporary file first then replaces 
+    data.json) to prevent data corruption during mid-write crashes.
+  * Functions: create_user(), find_user_by_username(), add_expense(), 
+    get_expenses(), delete_expense(), set_budget(), get_budgets().
+
+- backend/services/auth.py
+  * Password hashing & JWT token management.
+  * hash_password(password): Hashes plain passwords using pbkdf2:sha256.
+  * verify_password(password, hash): Verifies user login credentials.
+  * generate_token(user_id, username): Generates signed JWTs with expiration.
+  * require_auth decorator: Protects routes, extracts Authorization: Bearer token, 
+    verifies signature, and attaches user_id and username to request object.
+
+- backend/services/groq_client.py
+  * Centralized client wrapper for making LLM API calls to Groq.
+  * Handles Groq API initialization and sends chat completion requests to 
+    llama-3.3-70b-versatile model.
+
+- backend/services/categorizer.py
+  * AI auto-categorization service.
+  * categorize(description): Sends a single transaction description to Groq LLM 
+    to classify it into one of the preset categories (Food, Shopping, Housing, etc.).
+  * categorize_batch(descriptions): Sends an array of descriptions in ONE LLM call 
+    to efficiently auto-tag imported statement rows in bulk.
+
+- backend/services/document_parser.py
+  * Multi-format statement importer (CSV and PDF).
+  * parse_csv(file_bytes): Detects delimiters (, ; \t), skips metadata headers, 
+    matches flexible column aliases (Payee, Spent, Txn Date, Debit, etc.), and 
+    extracts structured transactions. Falls back to LLM parsing if non-standard.
+  * parse_pdf(file_bytes): Uses pdfplumber to extract raw text from PDF statements, 
+    hands text to Groq LLM, cleans markdown fences, and extracts JSON array.
+
+- backend/services/insights.py
+  * Spending trend analyzer.
+  * Calculates category spending totals for the last 30 days vs the prior 30 days.
+  * Formats numbers into a prompt and asks Groq LLM to generate actionable bullet 
+    spending insights.
+
+- backend/services/summary.py
+  * Pure calculation helper module (no I/O or AI).
+  * Computes lifetime total spending, totals grouped by category, totals grouped by 
+    month, and current month category totals for budget tracking.
+
+- backend/services/rag.py
+  * RAG (Retrieval-Augmented Generation) Financial Advisor engine.
+  * (See Section 3 for full deep-dive explanation).
+
+- backend/requirements.txt
+  * Python dependency manifest: Flask, flask-cors, python-dotenv, groq, 
+    sentence-transformers, PyJWT, pdfplumber, httpx.
+
+
+--------------------------------------------------------------------------------
+FRONTEND (frontend/)
+--------------------------------------------------------------------------------
+- frontend/src/App.jsx
+  * Main React dashboard component.
+  * Manages global application state (expenses, summary, categories).
+  * Renders top Executive Stats bar, Actions/Category Grid, AI Intelligence Hub, 
+    Monthly Trend Chart, and Transactions Table.
+
+- frontend/src/App.css & index.css
+  * Complete design system styling tokens (HSL colors, dark/light themes, 
+    glassmorphism effects, keyframe animations, card layouts, scrollable boxes).
+
+- frontend/src/api/client.js
+  * Axios API client communicating with Flask backend (http://localhost:5001/api).
+  * Includes request interceptor to automatically attach JWT bearer token and response 
+    interceptor to handle 401 token expiration.
+
+- frontend/src/context/AuthContext.jsx
+  * React Context provider storing logged-in user state (username, token) in localStorage.
+
+- frontend/src/context/ThemeContext.jsx
+  * React Context provider managing Light Mode / Dark Mode preference.
+
+- frontend/src/components/AuthPage.jsx
+  * Login & Signup form with tab switching and form validation.
+
+- frontend/src/components/ChatAssistant.jsx
+  * Conversational chat UI for asking questions to the RAG Financial Advisor.
+  * Fixed height (380px) with auto-scrolling chat bubble window.
+
+- frontend/src/components/InsightsCard.jsx
+  * AI spending insights card with internal scrollable text box.
+
+- frontend/src/components/ExpenseForm.jsx
+  * Add expense form with option to leave category blank for AI auto-tagging.
+
+- frontend/src/components/FileUpload.jsx
+  * Statement import file upload dropzone supporting .CSV and .PDF files.
+
+- frontend/src/components/BudgetTracker.jsx
+  * Monthly category budgets with color-coded spending progress bars.
+
+- frontend/src/components/CategoryPieChart.jsx & MonthlyTrendChart.jsx
+  * Visual chart components built with Recharts library.
+
+- frontend/src/components/ExpenseList.jsx
+  * Interactive transactions history table with color category badges and CSV export.
+
+
+================================================================================
+3. FULL DEEP-DIVE EXPLANATION OF RAG (RETRIEVAL-AUGMENTED GENERATION)
+================================================================================
+
+What is RAG?
+RAG stands for Retrieval-Augmented Generation. Instead of sending a question to an 
+LLM cold (where it wouldn't know your personal expenses), or dumping ALL your past 
+transactions into every prompt (which is expensive, slow, and exceeds LLM context 
+limits), RAG operates in 3 distinct steps:
+
+1. EMBEDDING (Converting Text to Mathematical Vectors):
+   - When a user asks a question (e.g. "How much did I spend on Starbucks?"), the system 
+     uses a local embedding model: sentence-transformers (all-MiniLM-L6-v2).
+   - This model runs 100% locally on your PC (no API call, free, 90MB size).
+   - It turns the user's question into a 384-dimensional vector (array of numbers).
+   - Simultaneously, it converts every expense in your database into a vector:
+     "2026-08-10: Starbucks iced latte ($6.50) [Category: Food]" --> [0.042, -0.115, 0.389, ...]
+
+2. RETRIEVAL (Mathematical Cosine Similarity Search):
+   - The system calculates the Cosine Similarity between the user question vector 
+     and each expense vector.
+   - Cosine Similarity measures the angle between vectors in 384-dimensional space:
+     * Similarity = 1.0 -> Identical semantic meaning.
+     * Similarity = 0.0 -> Unrelated topics.
+   - It ranks all expenses by similarity score and picks the TOP 8 most relevant 
+     transactions related to the user's question.
+
+3. AUGMENTED GENERATION (Constructing Prompt & Asking LLM):
+   - The backend constructs a targeted prompt containing ONLY those top 8 relevant 
+     expenses as factual context:
+     ---------------------------------------------------------------------
+     Context (User's relevant expenses):
+     - 2026-08-10: Starbucks iced latte ($6.50) [Category: Food]
+     
+     User Question: "How much did I spend on Starbucks?"
+     Instruction: Answer the user's question strictly using the provided context.
+     ---------------------------------------------------------------------
+   - This prompt is sent to Groq LLM (llama-3.3-70b-versatile).
+   - Groq returns a precise natural language response:
+     "You spent $6.50 on a Starbucks iced latte."
+
+Why is RAG powerful?
+- Fast & Low Cost: Only 8 relevant expense lines are sent to the cloud API instead of 
+  thousands of transactions.
+- Accurate: Eliminates LLM hallucinations because the LLM answers strictly from 
+  retrieved facts.
+- Private Embeddings: Vector generation happens locally on your computer.
+
+
+================================================================================
+4. DATA FLOW EXAMPLES
+================================================================================
+
+Example A: Adding an Expense with Auto-Categorization
+  1. User enters "Subway Sandwich", "$12.00", leaves category empty in ExpenseForm.jsx.
+  2. React calls POST /api/expenses in client.js with JWT header.
+  3. Flask app.py receives request -> calls categorize("Subway Sandwich") in categorizer.py.
+  4. categorizer.py sends prompt to Groq API -> Groq replies "Food".
+  5. data_store.py writes expense to data.json.
+  6. Response returned to frontend -> React updates UI pie charts and total outflow.
+
+Example B: Statement Import (PDF/CSV)
+  1. User drops bank_statement.pdf in FileUpload.jsx.
+  2. React calls POST /api/upload with FormData file.
+  3. Flask app.py passes file bytes to document_parser.py.
+  4. parse_pdf extracts text via pdfplumber -> hands text to Groq LLM to extract JSON array.
+  5. categorizer.py batch-categorizes all transaction descriptions in a single LLM prompt.
+  6. data_store.py saves all expenses to data.json -> returns count to UI.
+
+================================================================================

@@ -1,0 +1,65 @@
+========================================================================
+                      FINMATE - SETUP & RUN GUIDE
+========================================================================
+
+------------------------------------------------------------------------
+STEP 1: SETUP BACKEND (PYTHON VIRTUAL ENV & DEPENDENCIES)
+------------------------------------------------------------------------
+
+1. Open your terminal and navigate to the backend directory:
+   cd backend
+
+2. Create a Python virtual environment:
+   python3 -m venv venv
+
+3. Upgrade pip inside the virtual environment:
+   ./venv/bin/pip install --upgrade pip
+
+4. Install all Python dependencies from requirements.txt:
+   ./venv/bin/pip install -r requirements.txt
+
+5. Make sure backend/.env file exists with your Groq API key:
+   GROQ_API_KEY="your_groq_api_key_here"
+   GROQ_MODEL=llama-3.3-70b-versatile
+   EMBEDDING_MODEL=all-MiniLM-L6-v2
+   JWT_SECRET=dev-secret-change-me
+   JWT_EXPIRY_HOURS=24
+
+
+------------------------------------------------------------------------
+STEP 2: SETUP FRONTEND (NODE MODULES)
+------------------------------------------------------------------------
+
+1. Open your terminal and navigate to the frontend directory:
+   cd frontend
+
+2. Install Node.js packages:
+   npm install
+
+3. Make sure frontend/.env file exists:
+   VITE_API_URL=http://localhost:5001/api
+
+
+------------------------------------------------------------------------
+STEP 3: RUNNING THE PROJECT (2 TERMINAL WINDOWS)
+------------------------------------------------------------------------
+
+--- TERMINAL 1: BACKEND SERVER ---
+cd "/Users/karankalra/Downloads/New folder/practice/backend"
+./venv/bin/python app.py
+
+(Backend runs at: http://localhost:5001)
+
+
+--- TERMINAL 2: FRONTEND APP ---
+cd "/Users/karankalra/Downloads/New folder/practice/frontend"
+npm run dev
+
+(Frontend runs at: http://localhost:5173)
+
+
+------------------------------------------------------------------------
+STEP 4: OPEN IN BROWSER
+------------------------------------------------------------------------
+Open http://localhost:5173 in your browser to use FinMate!
+========================================================================
